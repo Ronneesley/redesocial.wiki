@@ -11,3 +11,18 @@ Para colaborar é necessário:
 3. Copiar o repositório para a sua máquina conforme os passos e imagens abaixo
  1. Clique em File depois em Clone repository...
  2. Na janela coloque a URL https://github.com/Ronneesley/redesocial.git e escolha o local onde será copiado o projeto, substitua o texto DIRETORIO_DE_DESTINO para isto.
+4. Mude o ramo (Branch) para primeira_codificacao conforme a imagem abaixo
+5. Para ver os itens abertos acesse o GitHub do projeto Na guia Issues, de preferência marque como favorito o projeto, conforme indicado na imagem abaixo. Após marcar como favorito adicionarei, seu nome aparecerá para que eu o adicione como colaborador do projeto.
+
+# Quais ferramentas utilizar?
+
+As ferramentas utilizadas para edição dos projetos são: [Notepad++ 7.4.2](https://notepad-plus-plus.org/download/v7.4.2.html), NetBeans 8.2 (utilizar versão completa), Pencil 3.0.4 e MySQL Community Edition 5.7+
+
+# Como enviar o que fiz?
+
+Após abrir e editar os arquivos do projeto no NetBeans, você deve:
+
+1. Acessar o menu Equipe e em seguida Fazer Commit... conforme apresentado na imagem abaixo:
+2. Na janela que aparecer você deve digitar uma mensagem informando o que você alterou. Apenas os arquivos que foram alterados são enviados. Veja a figura abaixo:
+3. Acesse novamente o menu Equipe, depois o submenu Remoto, depois a opção Expandir para Upstream para enviar os arquivos, conforme a figura abaixo:
+4. Digite seu usuário GitHub e sua senha, depois clique em Ok conforme a imagem abaixo. Pronto! Sua alteração foi enviada.
