@@ -12,7 +12,7 @@ Para colaborar é necessário:
  1. Clique em *File* depois em *Clone repository...*
  2. Na janela coloque a URL **https://github.com/Ronneesley/redesocial.git** e escolha o local onde será copiado o projeto, substitua o texto *DIRETORIO_DE_DESTINO* para isto.
 
-!(https://ronneesley.github.io/redesocial/imagens/clonar_repositorio_1.png)
+![Clonagem do repositório](https://ronneesley.github.io/redesocial/imagens/clonar_repositorio_1.png "Procedimento de clonagem do repositório")
 
 4. Mude o ramo (*Branch*) para **primeira_codificacao** conforme a imagem abaixo
 5. Para ver os itens abertos acesse o [GitHub do projeto](https://github.com/Ronneesley/redesocial). Na guia *Issues*, de preferência marque como favorito o projeto, conforme indicado na imagem abaixo. Após marcar como favorito adicionarei, seu nome aparecerá para que eu o adicione como colaborador do projeto.
