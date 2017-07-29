@@ -16,7 +16,12 @@ Para colaborar é necessário:
 ![Janela de especificação do repositório](https://ronneesley.github.io/redesocial/imagens/clonar_repositorio_2.png)
 
 4. Mude o ramo (*Branch*) para **primeira_codificacao** conforme a imagem abaixo
+
+![Alteração do ramo](https://ronneesley.github.io/redesocial/imagens/clonar_repositorio_3.png)
+
 5. Para ver os itens abertos acesse o [GitHub do projeto](https://github.com/Ronneesley/redesocial). Na guia *Issues*, de preferência marque como favorito o projeto, conforme indicado na imagem abaixo. Após marcar como favorito adicionarei, seu nome aparecerá para que eu o adicione como colaborador do projeto.
+
+![Problemas abertos](https://ronneesley.github.io/redesocial/imagens/atividades_abertas.png)
 
 # Quais ferramentas utilizar?
 
@@ -27,6 +32,17 @@ As ferramentas utilizadas para edição dos projetos são: [Notepad++ 7.4.2](htt
 Após abrir e editar os arquivos do projeto no NetBeans, você deve:
 
 1. Acessar o menu *Equipe* e em seguida *Fazer Commit...* conforme apresentado na imagem abaixo:
+
+![Fazendo commit](https://ronneesley.github.io/redesocial/imagens/enviar_1.png)
+
 2. Na janela que aparecer você deve digitar uma mensagem informando o que você alterou. Apenas os arquivos que foram alterados são enviados. Veja a figura abaixo:
+
+![Preenchendo a mensagem do commit](https://ronneesley.github.io/redesocial/imagens/enviar_2.png)
+
 3. Acesse novamente o menu *Equipe*, depois o submenu *Remoto*, depois a opção *Expandir para Upstream* para enviar os arquivos, conforme a figura abaixo:
+
+![Enviando para o repositório online](https://ronneesley.github.io/redesocial/imagens/enviar_3.png)
+
 4. Digite seu usuário GitHub e sua senha, depois clique em *Ok* conforme a imagem abaixo. Pronto! Sua alteração foi enviada.
+
+![Informando o login para enviar](https://ronneesley.github.io/redesocial/imagens/enviar_4.png)
