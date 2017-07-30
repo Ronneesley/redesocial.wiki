@@ -137,7 +137,7 @@ Anny Karoliny Moraes Ribeiro
 
 Brener Gomes de Jesus
 
-Daniel Moreira Cardoso
+Daniel Moreira Cardoso *
 
 Davi Ildeu de Faria
 
@@ -147,7 +147,7 @@ Fernando Maciel da Silva
 
 Gleyson Israel Alves
 
-Gusttavo Nunes Gomes
+Gusttavo Nunes Gomes *
 
 Heitor de Souza Oliveira
 
@@ -157,7 +157,7 @@ Ianka Talita Bastos de Assis
 
 Jeferson Rossini Ferreira Lourenço
 
-Jônatas de Souza Rezende
+Jônatas de Souza Rezende *
 
 Jonathan Silvestre Sousa
 
@@ -175,7 +175,7 @@ Macilon Arruda Peixoto
 
 Marcos Antonio Arriel Rodrigues
 
-Paulo Henrique Rodrigues Araujo
+Paulo Henrique Rodrigues Araujo *
 
 Salmi Nunes de Paula Junior
 
@@ -183,7 +183,7 @@ Thalia Santos de Santana
 
 Warley Rodrigues de Andrade
 
-Wesley Morais Felix
+Wesley Morais Felix *
 
 Willian Wallace de Matteus Silva
 
