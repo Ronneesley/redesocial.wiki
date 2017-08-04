@@ -259,9 +259,9 @@ Adallberto Lucena Moura
  
 Andrey Silva Ribeiro
 
-Anny Karoliny Moraes Ribeiro
+Anny Karoliny Moraes Ribeiro *
 
-Brener Gomes de Jesus
+Brener Gomes de Jesus *
 
 Daniel Moreira Cardoso
 
@@ -305,7 +305,7 @@ Paulo Henrique Rodrigues Araujo
 
 Salmi Nunes de Paula Junior
 
-Thalia Santos de Santana
+Thalia Santos de Santana *
 
 Warley Rodrigues de Andrade
 
