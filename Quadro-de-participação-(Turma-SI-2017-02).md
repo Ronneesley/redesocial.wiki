@@ -66,7 +66,7 @@ Willian Wallace de Matteus Silva *
 
 Adallberto Lucena Moura
  
-Andrey Silva Ribeiro
+Andrey Silva Ribeiro *
 
 Anny Karoliny Moraes Ribeiro
 
@@ -84,7 +84,7 @@ Gleyson Israel Alves
 
 Gusttavo Nunes Gomes
 
-Heitor de Souza Oliveira
+Heitor de Souza Oliveira *
 
 Ianka Talita Bastos de Assis
 
@@ -98,11 +98,11 @@ Jonathan Silvestre Sousa
 
 José Gilvan Jacinto Júnior
 
-Lara Caroline Damaceno Faria
+Lara Caroline Damaceno Faria *
 
-Lucas Pereira de Azevedo
+Lucas Pereira de Azevedo *
 
-Luciano de Carvalho Borba
+Luciano de Carvalho Borba *
 
 Maciele Xavier Rodrigues
 
