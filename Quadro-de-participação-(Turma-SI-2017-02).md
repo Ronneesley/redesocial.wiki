@@ -64,7 +64,7 @@ Willian Wallace de Matteus Silva *
 
 # Design/construção das páginas
 
-Adallberto Lucena Moura
+Adallberto Lucena Moura *
  
 Andrey Silva Ribeiro *
 
@@ -74,7 +74,7 @@ Brener Gomes de Jesus
 
 Daniel Moreira Cardoso
 
-Davi Ildeu de Faria
+Davi Ildeu de Faria *
 
 Eduardo de Oliveira Silva
 
@@ -86,11 +86,11 @@ Gusttavo Nunes Gomes
 
 Heitor de Souza Oliveira *
 
-Ianka Talita Bastos de Assis
+Ianka Talita Bastos de Assis *
 
 Ígor Justino Rodrigues *
 
-Jeferson Rossini Ferreira Lourenço
+Jeferson Rossini Ferreira Lourenço *
 
 Jônatas de Souza Rezende
 
@@ -106,7 +106,7 @@ Luciano de Carvalho Borba *
 
 Maciele Xavier Rodrigues
 
-Macilon Arruda Peixoto
+Macilon Arruda Peixoto *
 
 Marcos Antonio Arriel Rodrigues
 
