@@ -30,7 +30,7 @@ Jeferson Rossini Ferreira Lourenço **
 
 Jônatas de Souza Rezende *
 
-Jonathan Silvestre Sousa
+Jonathan Silvestre Sousa *
 
 José Gilvan Jacinto Júnior
 
