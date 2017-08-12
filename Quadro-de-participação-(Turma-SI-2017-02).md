@@ -81,7 +81,7 @@ Anny Karoliny Moraes Ribeiro
 
 Brener Gomes de Jesus
 
-Daniel Moreira Cardoso
+Daniel Moreira Cardoso *
 
 Davi Ildeu de Faria *
 
