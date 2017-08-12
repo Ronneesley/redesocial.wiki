@@ -1,3 +1,12 @@
+# Legenda
+
+* Pontuação cheia
+
+/ Pontuação parcial (*Representa casos em que a atividade foi entregue perto de estar completa, mas com falhas ou erros*)
+
+- Oportunidade perdida (*Serão 10 oportunidades*)
+
+
 # Programação
 
 Adallberto Lucena Moura ***
@@ -38,7 +47,7 @@ Lara Caroline Damaceno Faria **
 
 Lucas Pereira de Azevedo ****
 
-Luciano de Carvalho Borba *
+Luciano de Carvalho Borba */
 
 Maciele Xavier Rodrigues *
 
