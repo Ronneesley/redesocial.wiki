@@ -8,6 +8,8 @@ Primeiramente estude em: https://try.github.io/levels/1/challenges/1
 
 *git checkout primeira_codificação*
 
+A partir deste comando todos são emitidos do diretório do repositório, neste caso **redesocial**.
+
 # Registrando alterações
 
 *git commit -m "Mensagem descrevendo o que foi alterado. De preferência com a #COD da issue"*
