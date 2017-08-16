@@ -288,7 +288,7 @@ Heitor de Souza Oliveira
 
 Ianka Talita Bastos de Assis
 
-Ígor Justino Rodrigues ***
+Ígor Justino Rodrigues ****
 
 Jeferson Rossini Ferreira Lourenço
 
