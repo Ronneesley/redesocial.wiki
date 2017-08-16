@@ -43,7 +43,7 @@ Jonathan Silvestre Sousa *
 
 José Gilvan Jacinto Júnior -
 
-Lara Caroline Damaceno Faria ***
+Lara Caroline Damaceno Faria ****
 
 Lucas Pereira de Azevedo ****
 
