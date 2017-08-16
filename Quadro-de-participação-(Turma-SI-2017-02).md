@@ -21,7 +21,7 @@ Daniel Moreira Cardoso *****
 
 Davi Ildeu de Faria -
 
-Eduardo de Oliveira Silva *
+Eduardo de Oliveira Silva **
 
 Fernando Maciel da Silva /
 
