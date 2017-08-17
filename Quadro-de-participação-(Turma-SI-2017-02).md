@@ -35,7 +35,7 @@ Ianka Talita Bastos de Assis ***
 
 Ígor Justino Rodrigues *******
 
-Jeferson Rossini Ferreira Lourenço **
+Jeferson Rossini Ferreira Lourenço ***
 
 Jônatas de Souza Rezende *
 
