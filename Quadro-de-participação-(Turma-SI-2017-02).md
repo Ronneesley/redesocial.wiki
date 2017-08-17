@@ -51,7 +51,7 @@ Luciano de Carvalho Borba */
 
 Maciele Xavier Rodrigues *
 
-Macilon Arruda Peixoto ***
+Macilon Arruda Peixoto ****
 
 Marcos Antonio Arriel Rodrigues *
 
