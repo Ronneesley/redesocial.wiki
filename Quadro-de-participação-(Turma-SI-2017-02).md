@@ -314,7 +314,7 @@ Paulo Henrique Rodrigues Araujo *
 
 Salmi Nunes de Paula Junior
 
-Thalia Santos de Santana *
+Thalia Santos de Santana **
 
 Warley Rodrigues de Andrade *
 
