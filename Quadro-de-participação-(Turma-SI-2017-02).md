@@ -55,7 +55,7 @@ Macilon Arruda Peixoto ****
 
 Marcos Antonio Arriel Rodrigues *
 
-Paulo Henrique Rodrigues Araujo ****
+Paulo Henrique Rodrigues Araujo *****
 
 Salmi Nunes de Paula Junior ****
 
