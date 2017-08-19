@@ -9,7 +9,7 @@
 
 # Programação
 
-Adallberto Lucena Moura ***
+Adallberto Lucena Moura ****
  
 Andrey Silva Ribeiro *****
 
