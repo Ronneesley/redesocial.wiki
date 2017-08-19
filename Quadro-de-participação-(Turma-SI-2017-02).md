@@ -73,7 +73,7 @@ Willian Wallace de Matteus Silva *
 
 # Design/construção das páginas
 
-Adallberto Lucena Moura *
+Adallberto Lucena Moura **
  
 Andrey Silva Ribeiro **
 
@@ -95,7 +95,7 @@ Gusttavo Nunes Gomes *
 
 Heitor de Souza Oliveira *
 
-Ianka Talita Bastos de Assis *
+Ianka Talita Bastos de Assis **
 
 Ígor Justino Rodrigues ****
 
@@ -109,7 +109,7 @@ José Gilvan Jacinto Júnior
 
 Lara Caroline Damaceno Faria *
 
-Lucas Pereira de Azevedo *
+Lucas Pereira de Azevedo **
 
 Luciano de Carvalho Borba **
 
@@ -123,13 +123,13 @@ Paulo Henrique Rodrigues Araujo *
 
 Salmi Nunes de Paula Junior
 
-Thalia Santos de Santana *
+Thalia Santos de Santana **
 
 Warley Rodrigues de Andrade *
 
 Wesley Morais Felix *
 
-Willian Wallace de Matteus Silva
+Willian Wallace de Matteus Silva *
 
 
 
