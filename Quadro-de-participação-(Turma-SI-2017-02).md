@@ -292,7 +292,7 @@ Ianka Talita Bastos de Assis
 
 Jeferson Rossini Ferreira Lourenço
 
-Jônatas de Souza Rezende
+Jônatas de Souza Rezende *
 
 Jonathan Silvestre Sousa
 
