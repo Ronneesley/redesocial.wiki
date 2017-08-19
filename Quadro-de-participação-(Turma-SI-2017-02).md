@@ -245,7 +245,7 @@ Maciele Xavier Rodrigues
 
 Macilon Arruda Peixoto
 
-Marcos Antonio Arriel Rodrigues
+Marcos Antonio Arriel Rodrigues *
 
 Paulo Henrique Rodrigues Araujo
 
