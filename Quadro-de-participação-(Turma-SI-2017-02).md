@@ -12,7 +12,7 @@ Os líderes de equipe serão os primeiros que atingirem 10 pontos no critério d
 
 Eles terão direito a três membros em sua equipe, poderão definir tarefas e acompanhá-las;
 
-Cada atividade pontuada por um membro da equipe, também pontuará para o líder.
+Cada atividade pontuada por um membro da equipe, também pontuará para o líder (*desde que ocorra o acompanhamento adequado*).
 
 # Programação
 
