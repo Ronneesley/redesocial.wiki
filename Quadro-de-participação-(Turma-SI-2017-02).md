@@ -6,6 +6,13 @@
 
 - Oportunidade perdida (*Serão 10 oportunidades*)
 
+# Equipes
+
+Os líderes de equipe serão os primeiros que atingirem 10 pontos no critério de **programação**
+
+Eles terão direito a três membros em sua equipe, poderão definir tarefas e acompanhá-las;
+
+Cada atividade pontuada por um membro da equipe, também pontuará para o líder.
 
 # Programação
 
