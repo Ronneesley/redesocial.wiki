@@ -34,7 +34,7 @@ Fernando Maciel da Silva /*
 
 Gleyson Israel Alves **
 
-Gusttavo Nunes Gomes ****
+Gusttavo Nunes Gomes *****
 
 Heitor de Souza Oliveira **-
 
