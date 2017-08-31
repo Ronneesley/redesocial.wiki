@@ -153,7 +153,7 @@ Anny Karoliny Moraes Ribeiro
 
 Brener Gomes de Jesus
 
-Daniel Moreira Cardoso *
+Daniel Moreira Cardoso **
 
 Davi Ildeu de Faria
 
@@ -191,7 +191,7 @@ Macilon Arruda Peixoto
 
 Marcos Antonio Arriel Rodrigues
 
-Paulo Henrique Rodrigues Araujo *
+Paulo Henrique Rodrigues Araujo **
 
 Salmi Nunes de Paula Junior **
 
