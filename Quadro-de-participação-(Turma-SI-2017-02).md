@@ -4,7 +4,7 @@
 
 / Pontuação parcial (*Representa casos em que a atividade foi entregue perto de estar completa, mas com falhas ou erros*)
 
-- Oportunidade perdida (*Serão 10 oportunidades*)
+- Oportunidade perdida / atraso consecutivo (*Serão 10 oportunidades*)
 
 # Equipes
 
@@ -301,7 +301,7 @@ Jeferson Rossini Ferreira Lourenço
 
 Jônatas de Souza Rezende *
 
-Jonathan Silvestre Sousa -
+Jonathan Silvestre Sousa --
 
 José Gilvan Jacinto Júnior
 
