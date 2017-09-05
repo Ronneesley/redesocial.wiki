@@ -271,7 +271,7 @@ Willian Wallace de Matteus Silva
 
 # Documentação
 
-Adallberto Lucena Moura
+Adallberto Lucena Moura *
  
 Andrey Silva Ribeiro *
 
