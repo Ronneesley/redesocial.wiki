@@ -325,7 +325,7 @@ Thalia Santos de Santana **
 
 Warley Rodrigues de Andrade *
 
-Wesley Morais Felix
+Wesley Morais Felix -
 
 Willian Wallace de Matteus Silva **
 
