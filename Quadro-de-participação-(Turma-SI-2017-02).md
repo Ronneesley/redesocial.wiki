@@ -311,7 +311,7 @@ Lucas Pereira de Azevedo
 
 Luciano de Carvalho Borba /
 
-Maciele Xavier Rodrigues -
+Maciele Xavier Rodrigues -*
 
 Macilon Arruda Peixoto
 
