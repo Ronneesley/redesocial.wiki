@@ -248,15 +248,15 @@ Lucas Pereira de Azevedo
 
 Luciano de Carvalho Borba
 
-Maciele Xavier Rodrigues
+Maciele Xavier Rodrigues *
 
-Macilon Arruda Peixoto
+Macilon Arruda Peixoto *
 
-Marcos Antonio Arriel Rodrigues *
+Marcos Antonio Arriel Rodrigues **
 
-Paulo Henrique Rodrigues Araujo
+Paulo Henrique Rodrigues Araujo *
 
-Salmi Nunes de Paula Junior **
+Salmi Nunes de Paula Junior ***
 
 Thalia Santos de Santana **
 
