@@ -104,7 +104,7 @@ Heitor de Souza Oliveira *--
 
 Ianka Talita Bastos de Assis **
 
-Ígor Justino Rodrigues ************
+Ígor Justino Rodrigues *************
 
 Jeferson Rossini Ferreira Lourenço *
 
@@ -126,7 +126,7 @@ Macilon Arruda Peixoto **
 
 Marcos Antonio Arriel Rodrigues
 
-Paulo Henrique Rodrigues Araujo **
+Paulo Henrique Rodrigues Araujo ***
 
 Salmi Nunes de Paula Junior
 
@@ -357,7 +357,7 @@ Heitor de Souza Oliveira *
 
 Ianka Talita Bastos de Assis *
 
-Ígor Justino Rodrigues *******
+Ígor Justino Rodrigues ********
 
 Jeferson Rossini Ferreira Lourenço 
 
@@ -379,7 +379,7 @@ Macilon Arruda Peixoto *
 
 Marcos Antonio Arriel Rodrigues
 
-Paulo Henrique Rodrigues Araujo ***
+Paulo Henrique Rodrigues Araujo ****
 
 Salmi Nunes de Paula Junior *
 
