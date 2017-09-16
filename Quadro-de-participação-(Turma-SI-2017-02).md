@@ -26,7 +26,7 @@ Brener Gomes de Jesus **
 
 Daniel Moreira Cardoso ********
 
-Davi Ildeu de Faria -**
+Davi Ildeu de Faria -***
 
 Eduardo de Oliveira Silva ****
 
