@@ -24,7 +24,7 @@ Anny Karoliny Moraes Ribeiro */-
 
 Brener Gomes de Jesus **
 
-Daniel Moreira Cardoso ********
+Daniel Moreira Cardoso *********
 
 Davi Ildeu de Faria -***
 
@@ -40,7 +40,7 @@ Heitor de Souza Oliveira **--
 
 Ianka Talita Bastos de Assis ****
 
-Ígor Justino Rodrigues **********
+Ígor Justino Rodrigues ***********
 
 Jeferson Rossini Ferreira Lourenço ***
 
@@ -341,7 +341,7 @@ Anny Karoliny Moraes Ribeiro *
 
 Brener Gomes de Jesus *
 
-Daniel Moreira Cardoso **
+Daniel Moreira Cardoso ***
 
 Davi Ildeu de Faria
 
@@ -357,7 +357,7 @@ Heitor de Souza Oliveira *
 
 Ianka Talita Bastos de Assis *
 
-Ígor Justino Rodrigues ***
+Ígor Justino Rodrigues ****
 
 Jeferson Rossini Ferreira Lourenço 
 
