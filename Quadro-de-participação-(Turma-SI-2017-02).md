@@ -80,7 +80,7 @@ Willian Wallace de Matteus Silva ***
 
 # Design/construção das páginas
 
-Adallberto Lucena Moura **
+Adallberto Lucena Moura ***
  
 Andrey Silva Ribeiro ***
 
