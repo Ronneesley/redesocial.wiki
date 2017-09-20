@@ -34,7 +34,7 @@ Fernando Maciel da Silva /*-/
 
 Gleyson Israel Alves ***
 
-Gusttavo Nunes Gomes ******
+Gusttavo Nunes Gomes *******
 
 Heitor de Souza Oliveira **--
 
@@ -44,7 +44,7 @@ Ianka Talita Bastos de Assis ****
 
 Jeferson Rossini Ferreira Lourenço ****
 
-Jônatas de Souza Rezende ****
+Jônatas de Souza Rezende *****
 
 Jonathan Silvestre Sousa *
 
@@ -64,7 +64,7 @@ Marcos Antonio Arriel Rodrigues **--
 
 Paulo Henrique Rodrigues Araujo ********
 
-Salmi Nunes de Paula Junior ******
+Salmi Nunes de Paula Junior *******
 
 Thalia Santos de Santana ********
 
@@ -72,7 +72,7 @@ Warley Rodrigues de Andrade -*
 
 Wesley Morais Felix *****
 
-Willian Wallace de Matteus Silva **
+Willian Wallace de Matteus Silva ***
 
 
 
@@ -351,7 +351,7 @@ Fernando Maciel da Silva
 
 Gleyson Israel Alves *
 
-Gusttavo Nunes Gomes *
+Gusttavo Nunes Gomes **
 
 Heitor de Souza Oliveira *
 
@@ -361,7 +361,7 @@ Ianka Talita Bastos de Assis *
 
 Jeferson Rossini Ferreira Lourenço 
 
-Jônatas de Souza Rezende *
+Jônatas de Souza Rezende **
 
 Jonathan Silvestre Sousa
 
@@ -381,7 +381,7 @@ Marcos Antonio Arriel Rodrigues
 
 Paulo Henrique Rodrigues Araujo ****
 
-Salmi Nunes de Paula Junior *
+Salmi Nunes de Paula Junior **
 
 Thalia Santos de Santana *
 
@@ -389,4 +389,4 @@ Warley Rodrigues de Andrade
 
 Wesley Morais Felix *
 
-Willian Wallace de Matteus Silva *
+Willian Wallace de Matteus Silva **
