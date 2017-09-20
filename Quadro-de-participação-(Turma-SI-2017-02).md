@@ -361,7 +361,7 @@ Ianka Talita Bastos de Assis *
 
 Jeferson Rossini Ferreira Lourenço 
 
-Jônatas de Souza Rezende **
+Jônatas de Souza Rezende ***
 
 Jonathan Silvestre Sousa
 
@@ -379,7 +379,7 @@ Macilon Arruda Peixoto *
 
 Marcos Antonio Arriel Rodrigues
 
-Paulo Henrique Rodrigues Araujo ****
+Paulo Henrique Rodrigues Araujo *****
 
 Salmi Nunes de Paula Junior **
 
