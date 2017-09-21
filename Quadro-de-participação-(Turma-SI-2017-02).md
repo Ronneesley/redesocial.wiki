@@ -48,7 +48,7 @@ Jônatas de Souza Rezende *****
 
 Jonathan Silvestre Sousa *
 
-José Gilvan Jacinto Júnior ----
+José Gilvan Jacinto Júnior ----*
 
 Lara Caroline Damaceno Faria ********
 
