@@ -216,7 +216,7 @@ Anny Karoliny Moraes Ribeiro
 
 Brener Gomes de Jesus
 
-Daniel Moreira Cardoso
+Daniel Moreira Cardoso **
 
 Davi Ildeu de Faria
 
@@ -234,23 +234,23 @@ Ianka Talita Bastos de Assis
 
 Ígor Justino Rodrigues
 
-Jeferson Rossini Ferreira Lourenço *
+Jeferson Rossini Ferreira Lourenço ***
 
-Jônatas de Souza Rezende
+Jônatas de Souza Rezende **
 
-Jonathan Silvestre Sousa
+Jonathan Silvestre Sousa **
 
-José Gilvan Jacinto Júnior *
+José Gilvan Jacinto Júnior ***
 
-Lara Caroline Damaceno Faria *
+Lara Caroline Damaceno Faria ***
 
-Lucas Pereira de Azevedo *
+Lucas Pereira de Azevedo ***
 
-Luciano de Carvalho Borba *
+Luciano de Carvalho Borba ***
 
-Maciele Xavier Rodrigues *
+Maciele Xavier Rodrigues ***
 
-Macilon Arruda Peixoto *
+Macilon Arruda Peixoto ***
 
 Marcos Antonio Arriel Rodrigues **
 
