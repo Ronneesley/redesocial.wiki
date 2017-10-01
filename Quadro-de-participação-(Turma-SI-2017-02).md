@@ -20,17 +20,17 @@ Adallberto Lucena Moura ****
  
 Andrey Silva Ribeiro ********
 
-Anny Karoliny Moraes Ribeiro */-*
+Anny Karoliny Moraes Ribeiro **/-
 
 Brener Gomes de Jesus **
 
 Daniel Moreira Cardoso ************
 
-Davi Ildeu de Faria -***-
+Davi Ildeu de Faria ***--
 
 Eduardo de Oliveira Silva ****
 
-Fernando Maciel da Silva /*-/*
+Fernando Maciel da Silva **//-
 
 Gleyson Israel Alves ***
 
@@ -48,13 +48,13 @@ Jônatas de Souza Rezende *****
 
 Jonathan Silvestre Sousa **
 
-José Gilvan Jacinto Júnior ----***
+José Gilvan Jacinto Júnior ***----
 
 Lara Caroline Damaceno Faria **********
 
 Lucas Pereira de Azevedo ********
 
-Luciano de Carvalho Borba *//**
+Luciano de Carvalho Borba ***//
 
 Maciele Xavier Rodrigues ****
 
@@ -68,7 +68,7 @@ Salmi Nunes de Paula Junior **********
 
 Thalia Santos de Santana ********
 
-Warley Rodrigues de Andrade -**
+Warley Rodrigues de Andrade **-
 
 Wesley Morais Felix *****
 
@@ -301,7 +301,7 @@ Jeferson Rossini Ferreira Lourenço
 
 Jônatas de Souza Rezende *-
 
-Jonathan Silvestre Sousa --*
+Jonathan Silvestre Sousa *--
 
 José Gilvan Jacinto Júnior
 
@@ -311,7 +311,7 @@ Lucas Pereira de Azevedo *
 
 Luciano de Carvalho Borba /
 
-Maciele Xavier Rodrigues -*
+Maciele Xavier Rodrigues *-
 
 Macilon Arruda Peixoto
 
