@@ -16,9 +16,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Programação
 
-Adallberto Lucena Moura ****
+Adallberto Lucena Moura ****--
  
-Andrey Silva Ribeiro *********
+Andrey Silva Ribeiro *********--
 
 Anny Karoliny Moraes Ribeiro **/-
 
@@ -52,13 +52,13 @@ José Gilvan Jacinto Júnior ***------
 
 Lara Caroline Damaceno Faria **********
 
-Lucas Pereira de Azevedo ********
+Lucas Pereira de Azevedo ********--
 
 Luciano de Carvalho Borba ***//-----
 
 Maciele Xavier Rodrigues ****
 
-Macilon Arruda Peixoto *****
+Macilon Arruda Peixoto *****--
 
 Marcos Antonio Arriel Rodrigues ****--
 
