@@ -102,7 +102,7 @@ Gusttavo Nunes Gomes *
 
 Heitor de Souza Oliveira *-----
 
-Ianka Talita Bastos de Assis **
+Ianka Talita Bastos de Assis **--
 
 Ígor Justino Rodrigues **************
 
@@ -118,7 +118,7 @@ Lara Caroline Damaceno Faria ***
 
 Lucas Pereira de Azevedo **
 
-Luciano de Carvalho Borba **
+Luciano de Carvalho Borba **--
 
 Maciele Xavier Rodrigues *
 
@@ -130,7 +130,7 @@ Paulo Henrique Rodrigues Araujo ***
 
 Salmi Nunes de Paula Junior
 
-Thalia Santos de Santana **
+Thalia Santos de Santana **--
 
 Warley Rodrigues de Andrade */
 
