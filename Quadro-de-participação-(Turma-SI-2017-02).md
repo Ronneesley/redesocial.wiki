@@ -80,17 +80,17 @@ Willian Wallace de Matteus Silva *****
 
 # Design/construção das páginas
 
-Adallberto Lucena Moura ***
+Adallberto Lucena Moura ***--
  
 Andrey Silva Ribeiro ***
 
-Anny Karoliny Moraes Ribeiro *
+Anny Karoliny Moraes Ribeiro *--
 
 Brener Gomes de Jesus *
 
 Daniel Moreira Cardoso *****
 
-Davi Ildeu de Faria *----
+Davi Ildeu de Faria *------
 
 Eduardo de Oliveira Silva *
 
@@ -136,7 +136,7 @@ Warley Rodrigues de Andrade */
 
 Wesley Morais Felix **
 
-Willian Wallace de Matteus Silva *
+Willian Wallace de Matteus Silva *--
 
 
 
