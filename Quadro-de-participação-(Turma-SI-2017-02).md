@@ -36,7 +36,7 @@ Gleyson Israel Alves ***
 
 Gusttavo Nunes Gomes *********
 
-Heitor de Souza Oliveira **-----
+Heitor de Souza Oliveira **-----------
 
 Ianka Talita Bastos de Assis ****
 
