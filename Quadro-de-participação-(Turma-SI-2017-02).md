@@ -24,13 +24,13 @@ Anny Karoliny Moraes Ribeiro */-*
 
 Brener Gomes de Jesus **
 
-Daniel Moreira Cardoso ***********
+Daniel Moreira Cardoso ************
 
 Davi Ildeu de Faria -***-
 
 Eduardo de Oliveira Silva ****
 
-Fernando Maciel da Silva /*-/
+Fernando Maciel da Silva /*-/*
 
 Gleyson Israel Alves ***
 
@@ -341,13 +341,13 @@ Anny Karoliny Moraes Ribeiro *
 
 Brener Gomes de Jesus *
 
-Daniel Moreira Cardoso *******
+Daniel Moreira Cardoso ********
 
 Davi Ildeu de Faria
 
 Eduardo de Oliveira Silva
 
-Fernando Maciel da Silva
+Fernando Maciel da Silva *
 
 Gleyson Israel Alves *
 
