@@ -6,6 +6,8 @@
 
 - Oportunidade perdida / atraso consecutivo (*Serão 10 oportunidades*)
 
+(OK) Todas as oportunidades já foram dadas
+
 # Equipes
 
 Os líderes de equipe serão os primeiros que atingirem 10 pontos no critério de **programação**
@@ -18,13 +20,13 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 Adallberto Lucena Moura ****--
  
-Andrey Silva Ribeiro *********--
+(OK) Andrey Silva Ribeiro *********--
 
 Anny Karoliny Moraes Ribeiro **/-
 
 Brener Gomes de Jesus **/---
 
-Daniel Moreira Cardoso ************
+(OK) Daniel Moreira Cardoso ************
 
 Davi Ildeu de Faria ***--
 
@@ -36,11 +38,11 @@ Gleyson Israel Alves ***-
 
 Gusttavo Nunes Gomes *********
 
-Heitor de Souza Oliveira **-----------
+(OK) Heitor de Souza Oliveira **-----------
 
 Ianka Talita Bastos de Assis ****
 
-Ígor Justino Rodrigues ***********
+(OK) Ígor Justino Rodrigues ***********
 
 Jeferson Rossini Ferreira Lourenço ****----
 
@@ -50,11 +52,11 @@ Jonathan Silvestre Sousa **------
 
 José Gilvan Jacinto Júnior ***------
 
-Lara Caroline Damaceno Faria **********
+(OK) Lara Caroline Damaceno Faria **********
 
-Lucas Pereira de Azevedo ********--
+(OK) Lucas Pereira de Azevedo ********--
 
-Luciano de Carvalho Borba ***//-----
+(OK) Luciano de Carvalho Borba ***//-----
 
 Maciele Xavier Rodrigues ****
 
@@ -62,9 +64,9 @@ Macilon Arruda Peixoto *****--
 
 Marcos Antonio Arriel Rodrigues ****--
 
-Paulo Henrique Rodrigues Araujo **********
+(OK) Paulo Henrique Rodrigues Araujo **********
 
-Salmi Nunes de Paula Junior **********
+(OK) Salmi Nunes de Paula Junior **********
 
 Thalia Santos de Santana ********
 
@@ -104,7 +106,7 @@ Heitor de Souza Oliveira *-----
 
 Ianka Talita Bastos de Assis **--
 
-Ígor Justino Rodrigues **************
+(OK) Ígor Justino Rodrigues **************
 
 Jeferson Rossini Ferreira Lourenço *
 
