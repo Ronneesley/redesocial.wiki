@@ -24,7 +24,7 @@ Anny Karoliny Moraes Ribeiro */-*
 
 Brener Gomes de Jesus **
 
-Daniel Moreira Cardoso **********
+Daniel Moreira Cardoso ***********
 
 Davi Ildeu de Faria -***-
 
@@ -50,7 +50,7 @@ Jonathan Silvestre Sousa **
 
 José Gilvan Jacinto Júnior ----***
 
-Lara Caroline Damaceno Faria *********
+Lara Caroline Damaceno Faria **********
 
 Lucas Pereira de Azevedo ********
 
@@ -341,7 +341,7 @@ Anny Karoliny Moraes Ribeiro *
 
 Brener Gomes de Jesus *
 
-Daniel Moreira Cardoso ******
+Daniel Moreira Cardoso *******
 
 Davi Ildeu de Faria
 
@@ -367,7 +367,7 @@ Jonathan Silvestre Sousa
 
 José Gilvan Jacinto Júnior
 
-Lara Caroline Damaceno Faria *
+Lara Caroline Damaceno Faria **
 
 Lucas Pereira de Azevedo *
 
