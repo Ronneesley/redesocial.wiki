@@ -30,7 +30,7 @@ Brener Gomes de Jesus **/---
 
 Davi Ildeu de Faria ***--
 
-Eduardo de Oliveira Silva *****
+Eduardo de Oliveira Silva ******
 
 Fernando Maciel da Silva **//-
 
