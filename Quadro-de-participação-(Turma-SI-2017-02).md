@@ -149,7 +149,7 @@ Willian Wallace de Matteus Silva **
 
 Adallberto Lucena Moura
  
-Andrey Silva Ribeiro **
+Andrey Silva Ribeiro ***
 
 Anny Karoliny Moraes Ribeiro
 
@@ -169,7 +169,7 @@ Gusttavo Nunes Gomes **
 
 Heitor de Souza Oliveira ---
 
-Ianka Talita Bastos de Assis *
+Ianka Talita Bastos de Assis **
 
 Ígor Justino Rodrigues **
 
@@ -183,9 +183,9 @@ José Gilvan Jacinto Júnior
 
 Lara Caroline Damaceno Faria
 
-Lucas Pereira de Azevedo
+Lucas Pereira de Azevedo *
 
-Luciano de Carvalho Borba
+Luciano de Carvalho Borba 
 
 Maciele Xavier Rodrigues
 
@@ -197,7 +197,7 @@ Paulo Henrique Rodrigues Araujo ****
 
 Salmi Nunes de Paula Junior ***
 
-Thalia Santos de Santana **
+Thalia Santos de Santana ***
 
 Warley Rodrigues de Andrade *
 
@@ -275,7 +275,7 @@ Willian Wallace de Matteus Silva
 
 Adallberto Lucena Moura *
  
-Andrey Silva Ribeiro *
+Andrey Silva Ribeiro **
 
 Anny Karoliny Moraes Ribeiro **
 
@@ -295,7 +295,7 @@ Gusttavo Nunes Gomes ****
 
 Heitor de Souza Oliveira
 
-Ianka Talita Bastos de Assis *
+Ianka Talita Bastos de Assis **
 
 Ígor Justino Rodrigues ****
 
@@ -309,7 +309,7 @@ José Gilvan Jacinto Júnior
 
 Lara Caroline Damaceno Faria
 
-Lucas Pereira de Azevedo *
+Lucas Pereira de Azevedo **
 
 Luciano de Carvalho Borba /
 
@@ -323,7 +323,7 @@ Paulo Henrique Rodrigues Araujo **
 
 Salmi Nunes de Paula Junior
 
-Thalia Santos de Santana **
+Thalia Santos de Santana ***
 
 Warley Rodrigues de Andrade */
 
@@ -337,7 +337,7 @@ Willian Wallace de Matteus Silva **
 
 Adallberto Lucena Moura *
  
-Andrey Silva Ribeiro * 
+Andrey Silva Ribeiro **
 
 Anny Karoliny Moraes Ribeiro *
 
@@ -357,7 +357,7 @@ Gusttavo Nunes Gomes ***
 
 Heitor de Souza Oliveira *
 
-Ianka Talita Bastos de Assis **
+Ianka Talita Bastos de Assis ***
 
 Ígor Justino Rodrigues *********
 
@@ -371,7 +371,7 @@ José Gilvan Jacinto Júnior
 
 Lara Caroline Damaceno Faria **
 
-Lucas Pereira de Azevedo *
+Lucas Pereira de Azevedo **
 
 Luciano de Carvalho Borba **
 
@@ -385,7 +385,7 @@ Paulo Henrique Rodrigues Araujo ******
 
 Salmi Nunes de Paula Junior ****
 
-Thalia Santos de Santana **
+Thalia Santos de Santana ***
 
 Warley Rodrigues de Andrade
 
