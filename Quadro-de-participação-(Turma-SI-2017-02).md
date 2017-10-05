@@ -58,7 +58,7 @@ José Gilvan Jacinto Júnior ***------
 
 (OK) Luciano de Carvalho Borba ***//-----
 
-Maciele Xavier Rodrigues ****
+Maciele Xavier Rodrigues *****
 
 Macilon Arruda Peixoto *****--
 
