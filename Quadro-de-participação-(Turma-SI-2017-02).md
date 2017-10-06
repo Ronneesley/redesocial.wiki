@@ -26,7 +26,7 @@ Anny Karoliny Moraes Ribeiro **/-
 
 Brener Gomes de Jesus **/---
 
-(OK) Daniel Moreira Cardoso ************
+(OK) Daniel Moreira Cardoso *************
 
 Davi Ildeu de Faria ***--
 
