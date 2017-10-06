@@ -100,19 +100,19 @@ Fernando Maciel da Silva ***
 
 Gleyson Israel Alves *
 
-Gusttavo Nunes Gomes *
+Gusttavo Nunes Gomes **
 
 Heitor de Souza Oliveira *-----
 
 Ianka Talita Bastos de Assis ***
 
-(OK) Ígor Justino Rodrigues **************
+(OK) Ígor Justino Rodrigues ***************
 
-Jeferson Rossini Ferreira Lourenço *
+Jeferson Rossini Ferreira Lourenço **
 
 Jônatas de Souza Rezende *
 
-Jonathan Silvestre Sousa **
+Jonathan Silvestre Sousa ***
 
 José Gilvan Jacinto Júnior
 
@@ -120,13 +120,13 @@ Lara Caroline Damaceno Faria ***
 
 Lucas Pereira de Azevedo **
 
-Luciano de Carvalho Borba ***
+Luciano de Carvalho Borba ****
 
 Maciele Xavier Rodrigues *
 
 Macilon Arruda Peixoto **
 
-Marcos Antonio Arriel Rodrigues
+Marcos Antonio Arriel Rodrigues *
 
 Paulo Henrique Rodrigues Araujo ***
 
