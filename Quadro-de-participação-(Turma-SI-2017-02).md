@@ -82,9 +82,9 @@ Willian Wallace de Matteus Silva *****
 
 # Design/construção das páginas
 
-Adallberto Lucena Moura ***
+Adallberto Lucena Moura ****
  
-Andrey Silva Ribeiro ***
+Andrey Silva Ribeiro ****
 
 Anny Karoliny Moraes Ribeiro *
 
@@ -118,13 +118,13 @@ José Gilvan Jacinto Júnior
 
 Lara Caroline Damaceno Faria ***
 
-Lucas Pereira de Azevedo **
+Lucas Pereira de Azevedo ***
 
 Luciano de Carvalho Borba ***
 
 Maciele Xavier Rodrigues *
 
-Macilon Arruda Peixoto **
+Macilon Arruda Peixoto ***
 
 Marcos Antonio Arriel Rodrigues
 
@@ -335,9 +335,9 @@ Willian Wallace de Matteus Silva **
 
 # Participação do grupo
 
-Adallberto Lucena Moura *
+Adallberto Lucena Moura **
  
-Andrey Silva Ribeiro **
+Andrey Silva Ribeiro ***
 
 Anny Karoliny Moraes Ribeiro *
 
@@ -371,13 +371,13 @@ José Gilvan Jacinto Júnior
 
 Lara Caroline Damaceno Faria **
 
-Lucas Pereira de Azevedo **
+Lucas Pereira de Azevedo ***
 
 Luciano de Carvalho Borba **
 
 Maciele Xavier Rodrigues
 
-Macilon Arruda Peixoto *
+Macilon Arruda Peixoto **
 
 Marcos Antonio Arriel Rodrigues
 
