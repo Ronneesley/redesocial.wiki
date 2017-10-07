@@ -295,7 +295,7 @@ Gusttavo Nunes Gomes ****
 
 Heitor de Souza Oliveira
 
-Ianka Talita Bastos de Assis ***/
+Ianka Talita Bastos de Assis ****/
 
 Ígor Justino Rodrigues ****
 
