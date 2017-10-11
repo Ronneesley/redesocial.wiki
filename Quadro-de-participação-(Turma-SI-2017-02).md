@@ -38,7 +38,7 @@ Gleyson Israel Alves ***-
 
 (OK) Gusttavo Nunes Gomes **********
 
-(OK) Heitor de Souza Oliveira **-----------
+(OK) Heitor de Souza Oliveira **----------------
 
 Ianka Talita Bastos de Assis ****
 
