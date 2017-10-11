@@ -62,7 +62,7 @@ Maciele Xavier Rodrigues *****
 
 Macilon Arruda Peixoto ******--
 
-Marcos Antonio Arriel Rodrigues ****--
+Marcos Antonio Arriel Rodrigues ****/--
 
 (OK) Paulo Henrique Rodrigues Araujo **********
 
