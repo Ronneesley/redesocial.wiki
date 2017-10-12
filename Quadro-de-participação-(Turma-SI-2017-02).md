@@ -54,7 +54,7 @@ José Gilvan Jacinto Júnior ***------
 
 (OK) Lara Caroline Damaceno Faria ***********
 
-(OK) Lucas Pereira de Azevedo *********--
+(OK) Lucas Pereira de Azevedo **********--
 
 (OK) Luciano de Carvalho Borba ****//-----
 
