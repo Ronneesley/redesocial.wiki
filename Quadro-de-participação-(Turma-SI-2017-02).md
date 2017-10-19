@@ -210,25 +210,25 @@ Willian Wallace de Matteus Silva ***
 
 # Pesquisa
 
-Adallberto Lucena Moura *****
+Adallberto Lucena Moura **********
  
-Andrey Silva Ribeiro *******
+Andrey Silva Ribeiro ************
 
-Anny Karoliny Moraes Ribeiro *****
+Anny Karoliny Moraes Ribeiro **********
 
-Brener Gomes de Jesus *****
+Brener Gomes de Jesus **********
 
-Daniel Moreira Cardoso **
+Daniel Moreira Cardoso *******
 
-Davi Ildeu de Faria ********
+Davi Ildeu de Faria *************
 
-Eduardo de Oliveira Silva *****
+Eduardo de Oliveira Silva **********
 
 Fernando Maciel da Silva
 
 Gleyson Israel Alves *****
 
-Gusttavo Nunes Gomes *****
+Gusttavo Nunes Gomes **********
 
 Heitor de Souza Oliveira
 
@@ -238,7 +238,7 @@ Ianka Talita Bastos de Assis *****
 
 Jeferson Rossini Ferreira Lourenço ***
 
-Jônatas de Souza Rezende ****
+Jônatas de Souza Rezende *********
 
 Jonathan Silvestre Sousa **
 
@@ -335,25 +335,25 @@ Willian Wallace de Matteus Silva ***
 
 # Participação do grupo
 
-Adallberto Lucena Moura ***
+Adallberto Lucena Moura ****
  
-Andrey Silva Ribeiro *****
+Andrey Silva Ribeiro ******
 
-Anny Karoliny Moraes Ribeiro ***
+Anny Karoliny Moraes Ribeiro ****
 
-Brener Gomes de Jesus **
+Brener Gomes de Jesus ***
 
-Daniel Moreira Cardoso *********
+Daniel Moreira Cardoso **********
 
-Davi Ildeu de Faria **
+Davi Ildeu de Faria ***
 
-Eduardo de Oliveira Silva **
+Eduardo de Oliveira Silva ***
 
 Fernando Maciel da Silva *
 
 Gleyson Israel Alves **
 
-Gusttavo Nunes Gomes *****
+Gusttavo Nunes Gomes ******
 
 Heitor de Souza Oliveira *
 
@@ -363,7 +363,7 @@ Ianka Talita Bastos de Assis ****
 
 Jeferson Rossini Ferreira Lourenço 
 
-Jônatas de Souza Rezende *******
+Jônatas de Souza Rezende ********
 
 Jonathan Silvestre Sousa
 
