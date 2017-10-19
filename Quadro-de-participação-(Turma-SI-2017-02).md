@@ -335,7 +335,7 @@ Willian Wallace de Matteus Silva ***
 
 # Participação do grupo
 
-Adallberto Lucena Moura ****
+Adallberto Lucena Moura *****
  
 Andrey Silva Ribeiro ******
 
