@@ -118,7 +118,7 @@ José Gilvan Jacinto Júnior
 
 Lara Caroline Damaceno Faria ***
 
-Lucas Pereira de Azevedo **
+Lucas Pereira de Azevedo ****
 
 Luciano de Carvalho Borba ****
 
@@ -371,11 +371,11 @@ José Gilvan Jacinto Júnior *
 
 Lara Caroline Damaceno Faria ***
 
-Lucas Pereira de Azevedo ****
+Lucas Pereira de Azevedo ******
 
 Luciano de Carvalho Borba ***
 
-Maciele Xavier Rodrigues
+Maciele Xavier Rodrigues **
 
 Macilon Arruda Peixoto **
 
