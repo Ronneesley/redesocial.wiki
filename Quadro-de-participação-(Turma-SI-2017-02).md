@@ -56,7 +56,7 @@ José Gilvan Jacinto Júnior ***------
 
 (OK) Lucas Pereira de Azevedo ************--
 
-(OK) Luciano de Carvalho Borba ****//-----
+(OK) Luciano de Carvalho Borba *****//-----
 
 Maciele Xavier Rodrigues ******
 
