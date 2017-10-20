@@ -66,7 +66,7 @@ Marcos Antonio Arriel Rodrigues ****//--
 
 (OK) Paulo Henrique Rodrigues Araujo ***********
 
-(OK) Salmi Nunes de Paula Junior ***********
+(OK) Salmi Nunes de Paula Junior **************
 
 Thalia Santos de Santana ********
 
@@ -383,7 +383,7 @@ Marcos Antonio Arriel Rodrigues ****
 
 Paulo Henrique Rodrigues Araujo ***********
 
-Salmi Nunes de Paula Junior ********
+(OK) Salmi Nunes de Paula Junior ***********
 
 Thalia Santos de Santana *********
 
@@ -391,4 +391,4 @@ Warley Rodrigues de Andrade ***
 
 Wesley Morais Felix ***
 
-Willian Wallace de Matteus Silva *******
+(OK) Willian Wallace de Matteus Silva **********
