@@ -46,7 +46,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Jeferson Rossini Ferreira Lourenço ******----
 
-(OK) Jônatas de Souza Rezende **********
+(OK) Jônatas de Souza Rezende ***********
 
 (OK) Jonathan Silvestre Sousa ****------
 
