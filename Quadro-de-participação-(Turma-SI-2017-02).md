@@ -18,19 +18,19 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Programação
 
-(OK) Adallberto Lucena Moura ***********---
+(OK) Adallberto Lucena Moura ***********-----
  
 (OK) Andrey Silva Ribeiro *****************--
 
-(OK) Anny Karoliny Moraes Ribeiro *******/--
+(OK) Anny Karoliny Moraes Ribeiro *******/----
 
-(OK) Brener Gomes de Jesus *******/----
+(OK) Brener Gomes de Jesus *******/------
 
 (OK) Daniel Moreira Cardoso *************
 
-(OK) Davi Ildeu de Faria ********--
+(OK) Davi Ildeu de Faria ********----
 
-(OK) Eduardo de Oliveira Silva ***********
+(OK) Eduardo de Oliveira Silva ***********--
 
 Fernando Maciel da Silva ***//-
 
@@ -335,19 +335,19 @@ Willian Wallace de Matteus Silva ***
 
 # Participação do grupo
 
-Adallberto Lucena Moura ******
+Adallberto Lucena Moura ******-
  
 Andrey Silva Ribeiro *******
 
-Anny Karoliny Moraes Ribeiro *****
+Anny Karoliny Moraes Ribeiro *****-
 
-Brener Gomes de Jesus ***-
+Brener Gomes de Jesus ***--
 
 Daniel Moreira Cardoso ***********
 
-Davi Ildeu de Faria *****
+Davi Ildeu de Faria *****-
 
-Eduardo de Oliveira Silva ***
+Eduardo de Oliveira Silva ***-
 
 Fernando Maciel da Silva *
 
