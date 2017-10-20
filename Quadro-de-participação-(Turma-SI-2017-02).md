@@ -24,7 +24,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 Anny Karoliny Moraes Ribeiro *******/-
 
-(OK) Brener Gomes de Jesus *******/---
+(OK) Brener Gomes de Jesus *******/----
 
 (OK) Daniel Moreira Cardoso *************
 
@@ -44,7 +44,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Ígor Justino Rodrigues *****************
 
-Jeferson Rossini Ferreira Lourenço ****----
+Jeferson Rossini Ferreira Lourenço *****----
 
 (OK) Jônatas de Souza Rezende **********
 
