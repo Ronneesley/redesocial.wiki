@@ -44,7 +44,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Ígor Justino Rodrigues *****************
 
-Jeferson Rossini Ferreira Lourenço *****----
+(OK) Jeferson Rossini Ferreira Lourenço ******----
 
 (OK) Jônatas de Souza Rezende **********
 
