@@ -18,7 +18,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Programação
 
-(OK) Adallberto Lucena Moura ***********--
+(OK) Adallberto Lucena Moura ***********---
  
 (OK) Andrey Silva Ribeiro *****************--
 
