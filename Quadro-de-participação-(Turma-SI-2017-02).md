@@ -60,7 +60,7 @@ José Gilvan Jacinto Júnior ***------
 
 Maciele Xavier Rodrigues ******
 
-(OK) Macilon Arruda Peixoto ******///--
+(OK) Macilon Arruda Peixoto *******///--
 
 Marcos Antonio Arriel Rodrigues ****//--
 
