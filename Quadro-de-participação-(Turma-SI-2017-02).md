@@ -40,7 +40,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Heitor de Souza Oliveira **----------------
 
-Ianka Talita Bastos de Assis *********
+(OK) Ianka Talita Bastos de Assis **********
 
 (OK) Ígor Justino Rodrigues *****************
 
