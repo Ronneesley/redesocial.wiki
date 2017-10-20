@@ -210,17 +210,17 @@ Willian Wallace de Matteus Silva ***
 
 # Pesquisa
 
-Adallberto Lucena Moura ******
+Adallberto Lucena Moura ***********
  
-Andrey Silva Ribeiro ************
+Andrey Silva Ribeiro *****************
 
-Anny Karoliny Moraes Ribeiro ******
+Anny Karoliny Moraes Ribeiro ***********
 
-Brener Gomes de Jesus ******
+Brener Gomes de Jesus ******-----
 
-Daniel Moreira Cardoso *******
+Daniel Moreira Cardoso ************
 
-Davi Ildeu de Faria *********
+Davi Ildeu de Faria **************
 
 Eduardo de Oliveira Silva ******
 
@@ -335,17 +335,17 @@ Willian Wallace de Matteus Silva ***
 
 # Participação do grupo
 
-Adallberto Lucena Moura *****
+Adallberto Lucena Moura ******
  
-Andrey Silva Ribeiro ******
+Andrey Silva Ribeiro *******
 
-Anny Karoliny Moraes Ribeiro ****
+Anny Karoliny Moraes Ribeiro *****
 
-Brener Gomes de Jesus ***
+Brener Gomes de Jesus ***-
 
-Daniel Moreira Cardoso **********
+Daniel Moreira Cardoso ***********
 
-Davi Ildeu de Faria ***
+Davi Ildeu de Faria ****
 
 Eduardo de Oliveira Silva ***
 
