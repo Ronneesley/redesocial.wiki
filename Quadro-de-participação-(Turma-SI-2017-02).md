@@ -84,7 +84,7 @@ Willian Wallace de Matteus Silva *********
 
 Adallberto Lucena Moura ***
  
-Andrey Silva Ribeiro ******
+Andrey Silva Ribeiro *******
 
 Anny Karoliny Moraes Ribeiro **
 
@@ -108,7 +108,7 @@ Ianka Talita Bastos de Assis ******
 
 (OK) Ígor Justino Rodrigues ***************
 
-Jeferson Rossini Ferreira Lourenço ****
+Jeferson Rossini Ferreira Lourenço *****
 
 Jônatas de Souza Rezende ***
 
@@ -337,7 +337,7 @@ Willian Wallace de Matteus Silva ***
 
 Adallberto Lucena Moura ******-
  
-Andrey Silva Ribeiro ***********
+Andrey Silva Ribeiro ************
 
 Anny Karoliny Moraes Ribeiro *****-
 
@@ -361,7 +361,7 @@ Ianka Talita Bastos de Assis *******
 
 (OK) Ígor Justino Rodrigues ***********
 
-Jeferson Rossini Ferreira Lourenço ***
+Jeferson Rossini Ferreira Lourenço ****
 
 Jônatas de Souza Rezende *********
 
