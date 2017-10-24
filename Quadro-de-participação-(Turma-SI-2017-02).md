@@ -84,7 +84,7 @@ Willian Wallace de Matteus Silva *********
 
 Adallberto Lucena Moura ***
  
-Andrey Silva Ribeiro ********
+Andrey Silva Ribeiro *********
 
 Anny Karoliny Moraes Ribeiro **-
 
@@ -132,7 +132,7 @@ Paulo Henrique Rodrigues Araujo ***
 
 Salmi Nunes de Paula Junior *
 
-Thalia Santos de Santana ******
+Thalia Santos de Santana *******
 
 Warley Rodrigues de Andrade */
 
