@@ -321,7 +321,7 @@ Marcos Antonio Arriel Rodrigues **
 
 Paulo Henrique Rodrigues Araujo ***
 
-Salmi Nunes de Paula Junior *
+Salmi Nunes de Paula Junior **
 
 Thalia Santos de Santana *****
 
