@@ -56,7 +56,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Lucas Pereira de Azevedo ************--
 
-(OK) Luciano de Carvalho Borba *******//-----
+(OK) Luciano de Carvalho Borba ********//-----
 
 Maciele Xavier Rodrigues ******
 
