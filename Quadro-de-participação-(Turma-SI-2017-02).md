@@ -291,7 +291,7 @@ Fernando Maciel da Silva */-
 
 Gleyson Israel Alves *******/
 
-Gusttavo Nunes Gomes *******
+Gusttavo Nunes Gomes ********
 
 Heitor de Souza Oliveira
 
@@ -321,7 +321,7 @@ Marcos Antonio Arriel Rodrigues **
 
 Paulo Henrique Rodrigues Araujo ***
 
-Salmi Nunes de Paula Junior ***
+Salmi Nunes de Paula Junior ****
 
 Thalia Santos de Santana *****
 
@@ -353,7 +353,7 @@ Fernando Maciel da Silva *
 
 Gleyson Israel Alves ****
 
-Gusttavo Nunes Gomes **********
+(OK) Gusttavo Nunes Gomes ***********
 
 Heitor de Souza Oliveira *
 
@@ -383,7 +383,7 @@ Marcos Antonio Arriel Rodrigues ****
 
 Paulo Henrique Rodrigues Araujo ***********
 
-(OK) Salmi Nunes de Paula Junior ******************
+(OK) Salmi Nunes de Paula Junior *******************
 
 (OK) Thalia Santos de Santana *************
 
