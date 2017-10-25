@@ -311,7 +311,7 @@ Lara Caroline Damaceno Faria ****
 
 Lucas Pereira de Azevedo *****
 
-Luciano de Carvalho Borba ***********/
+Luciano de Carvalho Borba ************/
 
 Maciele Xavier Rodrigues ********-
 
