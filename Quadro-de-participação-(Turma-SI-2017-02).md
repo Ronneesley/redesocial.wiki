@@ -30,7 +30,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Davi Ildeu de Faria ********----
 
-(OK) Eduardo de Oliveira Silva ***********--
+(OK) Eduardo de Oliveira Silva ***********
 
 Fernando Maciel da Silva ***//-
 
