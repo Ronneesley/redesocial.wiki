@@ -279,7 +279,7 @@ Andrey Silva Ribeiro ****
 
 Anny Karoliny Moraes Ribeiro ************
 
-Brener Gomes de Jesus **/---
+Brener Gomes de Jesus **/--------
 
 Daniel Moreira Cardoso ***
 
@@ -315,7 +315,7 @@ Luciano de Carvalho Borba *************/
 
 Maciele Xavier Rodrigues ********-
 
-Macilon Arruda Peixoto ***
+Macilon Arruda Peixoto ********
 
 Marcos Antonio Arriel Rodrigues **
 
@@ -341,7 +341,7 @@ Andrey Silva Ribeiro **************
 
 Anny Karoliny Moraes Ribeiro ******-
 
-Brener Gomes de Jesus ***--
+Brener Gomes de Jesus ***---
 
 Daniel Moreira Cardoso ***********
 
@@ -377,7 +377,7 @@ Luciano de Carvalho Borba ****
 
 Maciele Xavier Rodrigues *****
 
-Macilon Arruda Peixoto **
+Macilon Arruda Peixoto ***
 
 Marcos Antonio Arriel Rodrigues ****
 
