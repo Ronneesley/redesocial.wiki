@@ -149,7 +149,7 @@ Willian Wallace de Matteus Silva **
 
 Adallberto Lucena Moura *
  
-Andrey Silva Ribeiro **
+Andrey Silva Ribeiro ***
 
 Anny Karoliny Moraes Ribeiro /
 
@@ -181,7 +181,7 @@ Jonathan Silvestre Sousa **---
 
 José Gilvan Jacinto Júnior
 
-Lara Caroline Damaceno Faria
+Lara Caroline Damaceno Faria *
 
 Lucas Pereira de Azevedo 
 
@@ -337,7 +337,7 @@ Willian Wallace de Matteus Silva ***
 
 Adallberto Lucena Moura ******-
  
-Andrey Silva Ribeiro **************
+Andrey Silva Ribeiro ***************
 
 Anny Karoliny Moraes Ribeiro ******-
 
@@ -369,7 +369,7 @@ Jonathan Silvestre Sousa *****
 
 José Gilvan Jacinto Júnior **
 
-Lara Caroline Damaceno Faria ****
+Lara Caroline Damaceno Faria *****
 
 Lucas Pereira de Azevedo ********
 
