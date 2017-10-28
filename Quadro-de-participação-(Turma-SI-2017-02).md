@@ -210,7 +210,7 @@ Willian Wallace de Matteus Silva ***
 
 # Pesquisa
 
-(OK) Adallberto Lucena Moura ***********
+(OK) Adallberto Lucena Moura ************
  
 (OK) Andrey Silva Ribeiro ********************
 
@@ -234,7 +234,7 @@ Heitor de Souza Oliveira
 
 (OK) Ianka Talita Bastos de Assis **********
 
-Ígor Justino Rodrigues *
+Ígor Justino Rodrigues **
 
 Jeferson Rossini Ferreira Lourenço *********
 
@@ -256,7 +256,7 @@ Macilon Arruda Peixoto ***
 
 (OK) Marcos Antonio Arriel Rodrigues ********--
 
-Paulo Henrique Rodrigues Araujo *******
+Paulo Henrique Rodrigues Araujo ********
 
 Salmi Nunes de Paula Junior *********
 
@@ -335,7 +335,7 @@ Willian Wallace de Matteus Silva ***
 
 # Participação do grupo
 
-Adallberto Lucena Moura ******-
+Adallberto Lucena Moura *******-
  
 (OK) Andrey Silva Ribeiro ***************
 
@@ -359,7 +359,7 @@ Heitor de Souza Oliveira *
 
 Ianka Talita Bastos de Assis *******
 
-(OK) Ígor Justino Rodrigues ***********
+(OK) Ígor Justino Rodrigues ************
 
 Jeferson Rossini Ferreira Lourenço *****
 
@@ -381,7 +381,7 @@ Macilon Arruda Peixoto ***
 
 Marcos Antonio Arriel Rodrigues ****-
 
-(OK) Paulo Henrique Rodrigues Araujo ***********
+(OK) Paulo Henrique Rodrigues Araujo ************
 
 (OK) Salmi Nunes de Paula Junior ***********************
 
