@@ -60,7 +60,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Maciele Xavier Rodrigues *********---
 
-(OK) Macilon Arruda Peixoto **********///--
+(OK) Macilon Arruda Peixoto ***********///--
 
 (OK) Marcos Antonio Arriel Rodrigues *****//-----
 
