@@ -42,7 +42,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Ianka Talita Bastos de Assis ***************
 
-(OK) Ígor Justino Rodrigues *****************
+(OK) Ígor Justino Rodrigues ******************
 
 (OK) Jeferson Rossini Ferreira Lourenço ************----
 
@@ -64,7 +64,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Marcos Antonio Arriel Rodrigues *****//-----
 
-(OK) Paulo Henrique Rodrigues Araujo ***********
+(OK) Paulo Henrique Rodrigues Araujo ************
 
 (OK) Salmi Nunes de Paula Junior ********************
 
@@ -359,7 +359,7 @@ Heitor de Souza Oliveira *
 
 Ianka Talita Bastos de Assis *******
 
-(OK) Ígor Justino Rodrigues ************
+(OK) Ígor Justino Rodrigues *************
 
 Jeferson Rossini Ferreira Lourenço *****
 
@@ -381,7 +381,7 @@ Macilon Arruda Peixoto ***
 
 Marcos Antonio Arriel Rodrigues ****-
 
-(OK) Paulo Henrique Rodrigues Araujo ************
+(OK) Paulo Henrique Rodrigues Araujo *************
 
 (OK) Salmi Nunes de Paula Junior ***********************
 
