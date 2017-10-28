@@ -82,27 +82,27 @@ Wesley Morais Felix *****
 
 # Design/construção das páginas
 
-Adallberto Lucena Moura ****
+(OPT) Adallberto Lucena Moura ****
  
-Andrey Silva Ribeiro *********
+(OK) Andrey Silva Ribeiro **********
 
-Anny Karoliny Moraes Ribeiro **-
+(OPT) Anny Karoliny Moraes Ribeiro **-
 
-Brener Gomes de Jesus *
+(OPT) Brener Gomes de Jesus *
 
-Daniel Moreira Cardoso ******
+(OPT) Daniel Moreira Cardoso ******
 
 Davi Ildeu de Faria **----
 
-Eduardo de Oliveira Silva *
+(OPT) Eduardo de Oliveira Silva *
 
-Fernando Maciel da Silva ***
+(OPT) Fernando Maciel da Silva ***
 
-Gleyson Israel Alves ***
+(OPT) Gleyson Israel Alves ***
 
-Gusttavo Nunes Gomes *****
+(OPT) Gusttavo Nunes Gomes *****
 
-Heitor de Souza Oliveira *-----
+(DES) Heitor de Souza Oliveira *-----
 
 Ianka Talita Bastos de Assis ******
 
@@ -110,35 +110,35 @@ Ianka Talita Bastos de Assis ******
 
 Jeferson Rossini Ferreira Lourenço ******
 
-Jônatas de Souza Rezende ***
+(OPT) Jônatas de Souza Rezende ***
 
-Jonathan Silvestre Sousa ***
+(OPT) Jonathan Silvestre Sousa ***
 
-José Gilvan Jacinto Júnior
+(OPT) José Gilvan Jacinto Júnior
 
-Lara Caroline Damaceno Faria ****
+(OPT) Lara Caroline Damaceno Faria ****
 
-Lucas Pereira de Azevedo *****
+(OPT) Lucas Pereira de Azevedo *****
 
-Luciano de Carvalho Borba ****
+(OPT) Luciano de Carvalho Borba ****
 
-Maciele Xavier Rodrigues ****
+(OPT) Maciele Xavier Rodrigues ****
 
-Macilon Arruda Peixoto **
+(OPT) Macilon Arruda Peixoto **
 
-Marcos Antonio Arriel Rodrigues **
+(OPT) Marcos Antonio Arriel Rodrigues **
 
-Paulo Henrique Rodrigues Araujo ***
+(OPT) Paulo Henrique Rodrigues Araujo ***
 
-Salmi Nunes de Paula Junior *
+(OPT) Salmi Nunes de Paula Junior *
 
 Thalia Santos de Santana *******
 
-Warley Rodrigues de Andrade */
+(OPT) Warley Rodrigues de Andrade */
 
-Wesley Morais Felix **
+(OPT) Wesley Morais Felix **
 
-Willian Wallace de Matteus Silva **
+(OPT) Willian Wallace de Matteus Silva **
 
 
 
