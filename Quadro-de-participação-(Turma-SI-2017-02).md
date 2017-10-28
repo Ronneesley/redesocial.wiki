@@ -62,7 +62,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Macilon Arruda Peixoto **********///--
 
-Marcos Antonio Arriel Rodrigues *****//-----
+(OK) Marcos Antonio Arriel Rodrigues *****//-----
 
 (OK) Paulo Henrique Rodrigues Araujo ***********
 
@@ -74,7 +74,7 @@ Warley Rodrigues de Andrade **-
 
 Wesley Morais Felix *****
 
-Willian Wallace de Matteus Silva ************
+(OK) Willian Wallace de Matteus Silva ************
 
 
 
@@ -193,7 +193,7 @@ Macilon Arruda Peixoto
 
 Marcos Antonio Arriel Rodrigues ******
 
-Paulo Henrique Rodrigues Araujo ************
+(OK) Paulo Henrique Rodrigues Araujo ************
 
 Salmi Nunes de Paula Junior ******
 
@@ -210,17 +210,17 @@ Willian Wallace de Matteus Silva ***
 
 # Pesquisa
 
-Adallberto Lucena Moura ***********
+(OK) Adallberto Lucena Moura ***********
  
-Andrey Silva Ribeiro *****************
+(OK) Andrey Silva Ribeiro ********************
 
-Anny Karoliny Moraes Ribeiro ***********
+(OK) Anny Karoliny Moraes Ribeiro ***********
 
-Brener Gomes de Jesus ******-----
+(OK) Brener Gomes de Jesus ******-----
 
-Daniel Moreira Cardoso ************
+(OK) Daniel Moreira Cardoso ************
 
-Davi Ildeu de Faria *****************
+(OK) Davi Ildeu de Faria *****************
 
 Eduardo de Oliveira Silva ********
 
@@ -228,7 +228,7 @@ Fernando Maciel da Silva
 
 Gleyson Israel Alves *
 
-Gusttavo Nunes Gomes **********
+(OK) Gusttavo Nunes Gomes **********
 
 Heitor de Souza Oliveira
 
@@ -236,9 +236,9 @@ Ianka Talita Bastos de Assis *****
 
 Ígor Justino Rodrigues *
 
-Jeferson Rossini Ferreira Lourenço ***
+Jeferson Rossini Ferreira Lourenço ******
 
-Jônatas de Souza Rezende ***********
+(OK) Jônatas de Souza Rezende ***********
 
 Jonathan Silvestre Sousa **
 
@@ -254,13 +254,13 @@ Maciele Xavier Rodrigues *****--
 
 Macilon Arruda Peixoto ***
 
-Marcos Antonio Arriel Rodrigues ********--
+(OK) Marcos Antonio Arriel Rodrigues ********--
 
 Paulo Henrique Rodrigues Araujo *******
 
 Salmi Nunes de Paula Junior *********
 
-Thalia Santos de Santana **********
+(OK) Thalia Santos de Santana **********
 
 Warley Rodrigues de Andrade ******
 
@@ -277,15 +277,15 @@ Adallberto Lucena Moura **
  
 Andrey Silva Ribeiro ****
 
-Anny Karoliny Moraes Ribeiro ************
+(OK) Anny Karoliny Moraes Ribeiro ************
 
-Brener Gomes de Jesus **/--------
+(OK) Brener Gomes de Jesus **/--------
 
 Daniel Moreira Cardoso ***
 
 Davi Ildeu de Faria
 
-Eduardo de Oliveira Silva ************
+(OK) Eduardo de Oliveira Silva ************
 
 Fernando Maciel da Silva */-
 
@@ -301,17 +301,17 @@ Ianka Talita Bastos de Assis ****/
 
 Jeferson Rossini Ferreira Lourenço **
 
-Jônatas de Souza Rezende *************
+(OK) Jônatas de Souza Rezende *************
 
 Jonathan Silvestre Sousa ***--
 
-José Gilvan Jacinto Júnior ***********
+(OK) José Gilvan Jacinto Júnior ***********
 
 Lara Caroline Damaceno Faria ****
 
 Lucas Pereira de Azevedo ******
 
-Luciano de Carvalho Borba **************/
+(OK) Luciano de Carvalho Borba **************/
 
 Maciele Xavier Rodrigues ********-
 
@@ -325,7 +325,7 @@ Salmi Nunes de Paula Junior ****
 
 Thalia Santos de Santana *****
 
-Warley Rodrigues de Andrade *************/
+(OK) Warley Rodrigues de Andrade *************/
 
 Wesley Morais Felix ----
 
@@ -337,13 +337,13 @@ Willian Wallace de Matteus Silva ***
 
 Adallberto Lucena Moura ******-
  
-Andrey Silva Ribeiro ***************
+(OK) Andrey Silva Ribeiro ***************
 
 Anny Karoliny Moraes Ribeiro ******-
 
 Brener Gomes de Jesus ***---
 
-Daniel Moreira Cardoso ***********
+(OK) Daniel Moreira Cardoso ***********
 
 Davi Ildeu de Faria *****-
 
@@ -363,7 +363,7 @@ Ianka Talita Bastos de Assis *******
 
 Jeferson Rossini Ferreira Lourenço ****
 
-Jônatas de Souza Rezende ***********
+(OK) Jônatas de Souza Rezende ***********
 
 Jonathan Silvestre Sousa *****
 
@@ -381,7 +381,7 @@ Macilon Arruda Peixoto ***
 
 Marcos Antonio Arriel Rodrigues ****-
 
-Paulo Henrique Rodrigues Araujo ***********
+(OK) Paulo Henrique Rodrigues Araujo ***********
 
 (OK) Salmi Nunes de Paula Junior *********************
 
