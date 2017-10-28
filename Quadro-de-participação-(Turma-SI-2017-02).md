@@ -82,7 +82,7 @@ Wesley Morais Felix *****
 
 # Design/construção das páginas
 
-Adallberto Lucena Moura ***
+Adallberto Lucena Moura ****
  
 Andrey Silva Ribeiro *********
 
@@ -90,7 +90,7 @@ Anny Karoliny Moraes Ribeiro **-
 
 Brener Gomes de Jesus *
 
-Daniel Moreira Cardoso *****
+Daniel Moreira Cardoso ******
 
 Davi Ildeu de Faria *----
 
@@ -108,7 +108,7 @@ Ianka Talita Bastos de Assis ******
 
 (OK) Ígor Justino Rodrigues ***************
 
-Jeferson Rossini Ferreira Lourenço *****
+Jeferson Rossini Ferreira Lourenço ******
 
 Jônatas de Souza Rezende ***
 
