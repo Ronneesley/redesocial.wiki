@@ -92,7 +92,7 @@ Wesley Morais Felix *****
 
 (OPT) Daniel Moreira Cardoso ******
 
-Davi Ildeu de Faria **----
+(OPT) Davi Ildeu de Faria **----
 
 (OPT) Eduardo de Oliveira Silva *
 
@@ -104,11 +104,11 @@ Davi Ildeu de Faria **----
 
 (DES) Heitor de Souza Oliveira *-----
 
-Ianka Talita Bastos de Assis ******
+(OPT) Ianka Talita Bastos de Assis ******
 
 (OK) Ígor Justino Rodrigues ***************
 
-Jeferson Rossini Ferreira Lourenço ******
+(OPT) Jeferson Rossini Ferreira Lourenço ******
 
 (OPT) Jônatas de Souza Rezende ***
 
@@ -132,7 +132,7 @@ Jeferson Rossini Ferreira Lourenço ******
 
 (OPT) Salmi Nunes de Paula Junior *
 
-Thalia Santos de Santana *******
+(OPT) Thalia Santos de Santana *******
 
 (OPT) Warley Rodrigues de Andrade */
 
