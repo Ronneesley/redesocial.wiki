@@ -50,7 +50,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Jonathan Silvestre Sousa *********------
 
-(OK) José Gilvan Jacinto Júnior ****-----------
+(OK) José Gilvan Jacinto Júnior *****-----------
 
 (OK) Lara Caroline Damaceno Faria *************
 
