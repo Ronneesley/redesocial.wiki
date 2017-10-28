@@ -147,7 +147,7 @@ Willian Wallace de Matteus Silva **
 
 # Banco de dados
 
-Adallberto Lucena Moura *
+Adallberto Lucena Moura **
  
 Andrey Silva Ribeiro ***
 
