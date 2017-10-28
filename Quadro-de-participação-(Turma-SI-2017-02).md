@@ -165,7 +165,7 @@ Fernando Maciel da Silva *---
 
 Gleyson Israel Alves *
 
-Gusttavo Nunes Gomes ***
+Gusttavo Nunes Gomes *****
 
 Heitor de Souza Oliveira ---
 
@@ -173,7 +173,7 @@ Ianka Talita Bastos de Assis *
 
 Ígor Justino Rodrigues **
 
-Jeferson Rossini Ferreira Lourenço
+Jeferson Rossini Ferreira Lourenço **
 
 Jônatas de Souza Rezende *******
 
@@ -181,7 +181,7 @@ Jonathan Silvestre Sousa **---
 
 José Gilvan Jacinto Júnior
 
-Lara Caroline Damaceno Faria *
+Lara Caroline Damaceno Faria ***
 
 Lucas Pereira de Azevedo 
 
@@ -353,7 +353,7 @@ Fernando Maciel da Silva *
 
 Gleyson Israel Alves ****
 
-(OK) Gusttavo Nunes Gomes ************
+(OK) Gusttavo Nunes Gomes *************
 
 Heitor de Souza Oliveira *
 
@@ -361,7 +361,7 @@ Ianka Talita Bastos de Assis *******
 
 (OK) Ígor Justino Rodrigues ***********
 
-Jeferson Rossini Ferreira Lourenço ****
+Jeferson Rossini Ferreira Lourenço *****
 
 (OK) Jônatas de Souza Rezende ***********
 
@@ -369,7 +369,7 @@ Jonathan Silvestre Sousa *****
 
 José Gilvan Jacinto Júnior **-
 
-Lara Caroline Damaceno Faria *****
+Lara Caroline Damaceno Faria ******
 
 Lucas Pereira de Azevedo ********
 
