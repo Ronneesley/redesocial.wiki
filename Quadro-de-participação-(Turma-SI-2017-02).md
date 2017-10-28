@@ -222,17 +222,17 @@ Willian Wallace de Matteus Silva ***
 
 (OK) Davi Ildeu de Faria *****************
 
-Eduardo de Oliveira Silva ********
+(OK) Eduardo de Oliveira Silva ********-----
 
-Fernando Maciel da Silva
+Fernando Maciel da Silva -----
 
-Gleyson Israel Alves *
+Gleyson Israel Alves *-----
 
-(OK) Gusttavo Nunes Gomes **********
+(OK) Gusttavo Nunes Gomes ***************
 
 Heitor de Souza Oliveira
 
-Ianka Talita Bastos de Assis *****
+(OK) Ianka Talita Bastos de Assis **********
 
 Ígor Justino Rodrigues *
 
