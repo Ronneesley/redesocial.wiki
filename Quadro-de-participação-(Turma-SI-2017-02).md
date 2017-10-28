@@ -50,7 +50,7 @@ Fernando Maciel da Silva ***//-
 
 (OK) Jonathan Silvestre Sousa ********------
 
-(OK) José Gilvan Jacinto Júnior ****--------
+(OK) José Gilvan Jacinto Júnior ****-----------
 
 (OK) Lara Caroline Damaceno Faria *************
 
@@ -58,23 +58,23 @@ Fernando Maciel da Silva ***//-
 
 (OK) Luciano de Carvalho Borba ********//-----
 
-Maciele Xavier Rodrigues *********
+(OK) Maciele Xavier Rodrigues *********---
 
 (OK) Macilon Arruda Peixoto **********///--
 
-Marcos Antonio Arriel Rodrigues *****//--
+Marcos Antonio Arriel Rodrigues *****//-----
 
 (OK) Paulo Henrique Rodrigues Araujo ***********
 
 (OK) Salmi Nunes de Paula Junior *******************
 
-Thalia Santos de Santana *********
+(OK) Thalia Santos de Santana ************
 
 Warley Rodrigues de Andrade **-
 
 Wesley Morais Felix *****
 
-Willian Wallace de Matteus Silva *********
+Willian Wallace de Matteus Silva ************
 
 
 
@@ -242,7 +242,7 @@ Jônatas de Souza Rezende ***********
 
 Jonathan Silvestre Sousa **
 
-José Gilvan Jacinto Júnior ***
+José Gilvan Jacinto Júnior ***--
 
 Lara Caroline Damaceno Faria ***
 
@@ -250,23 +250,23 @@ Lucas Pereira de Azevedo *******
 
 Luciano de Carvalho Borba ***
 
-Maciele Xavier Rodrigues *****
+Maciele Xavier Rodrigues *****--
 
 Macilon Arruda Peixoto ***
 
-Marcos Antonio Arriel Rodrigues ********
+Marcos Antonio Arriel Rodrigues ********--
 
 Paulo Henrique Rodrigues Araujo *******
 
 Salmi Nunes de Paula Junior *********
 
-Thalia Santos de Santana ********
+Thalia Santos de Santana **********
 
 Warley Rodrigues de Andrade ******
 
 Wesley Morais Felix ******
 
-Willian Wallace de Matteus Silva ******
+Willian Wallace de Matteus Silva ********
 
 
 
@@ -367,7 +367,7 @@ Jônatas de Souza Rezende ***********
 
 Jonathan Silvestre Sousa *****
 
-José Gilvan Jacinto Júnior **
+José Gilvan Jacinto Júnior **-
 
 Lara Caroline Damaceno Faria *****
 
@@ -375,20 +375,20 @@ Lucas Pereira de Azevedo ********
 
 Luciano de Carvalho Borba ****
 
-Maciele Xavier Rodrigues *****
+Maciele Xavier Rodrigues *****-
 
 Macilon Arruda Peixoto ***
 
-Marcos Antonio Arriel Rodrigues ****
+Marcos Antonio Arriel Rodrigues ****-
 
 Paulo Henrique Rodrigues Araujo ***********
 
 (OK) Salmi Nunes de Paula Junior *********************
 
-(OK) Thalia Santos de Santana *************
+(OK) Thalia Santos de Santana **************
 
 Warley Rodrigues de Andrade ****
 
 Wesley Morais Felix ***
 
-(OK) Willian Wallace de Matteus Silva **********
+(OK) Willian Wallace de Matteus Silva ***********
