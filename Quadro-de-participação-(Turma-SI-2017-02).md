@@ -157,19 +157,19 @@ Brener Gomes de Jesus **
 
 Daniel Moreira Cardoso ***
 
-Davi Ildeu de Faria *
+(OPT) Davi Ildeu de Faria *
 
-Eduardo de Oliveira Silva *
+(OPT) Eduardo de Oliveira Silva *
 
 Fernando Maciel da Silva *---
 
-Gleyson Israel Alves *
+(OPT) Gleyson Israel Alves *
 
 Gusttavo Nunes Gomes *********
 
 Heitor de Souza Oliveira ---
 
-Ianka Talita Bastos de Assis *
+(OPT) Ianka Talita Bastos de Assis *
 
 Ígor Justino Rodrigues **
 
@@ -179,17 +179,17 @@ Jônatas de Souza Rezende *******
 
 Jonathan Silvestre Sousa **---
 
-José Gilvan Jacinto Júnior
+(OPT) José Gilvan Jacinto Júnior
 
 Lara Caroline Damaceno Faria ***
 
-Lucas Pereira de Azevedo 
+(OPT) Lucas Pereira de Azevedo 
 
-Luciano de Carvalho Borba 
+(OPT) Luciano de Carvalho Borba 
 
-Maciele Xavier Rodrigues
+(OPT) Maciele Xavier Rodrigues
 
-Macilon Arruda Peixoto
+(OPT) Macilon Arruda Peixoto
 
 Marcos Antonio Arriel Rodrigues ******
 
@@ -199,7 +199,7 @@ Marcos Antonio Arriel Rodrigues ******
 
 Thalia Santos de Santana ********
 
-Warley Rodrigues de Andrade *
+(OPT) Warley Rodrigues de Andrade *
 
 Wesley Morais Felix *
 
