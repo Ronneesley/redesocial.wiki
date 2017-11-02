@@ -291,13 +291,13 @@ Fernando Maciel da Silva */-
 
 Gleyson Israel Alves ********/
 
-(OK) Gusttavo Nunes Gomes **********
+(OK) Gusttavo Nunes Gomes ********************
 
 Heitor de Souza Oliveira
 
-Ianka Talita Bastos de Assis *****/
+(OK) Ianka Talita Bastos de Assis ***************/
 
-Ígor Justino Rodrigues ******
+(OK) Ígor Justino Rodrigues ****************
 
 Jeferson Rossini Ferreira Lourenço ****
 
@@ -323,9 +323,9 @@ Paulo Henrique Rodrigues Araujo ***
 
 Salmi Nunes de Paula Junior *****
 
-Thalia Santos de Santana *****
+(OK) Thalia Santos de Santana ***************
 
-(OK) Warley Rodrigues de Andrade *************/
+(OK) Warley Rodrigues de Andrade ***********************/
 
 Wesley Morais Felix ----
 
