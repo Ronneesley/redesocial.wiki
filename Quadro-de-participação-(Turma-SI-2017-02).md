@@ -100,7 +100,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Gleyson Israel Alves ***
 
-(OPT) Gusttavo Nunes Gomes *****
+(OPT) Gusttavo Nunes Gomes ******
 
 (DES) Heitor de Souza Oliveira *-----
 
@@ -130,7 +130,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Paulo Henrique Rodrigues Araujo ***
 
-(OPT) Salmi Nunes de Paula Junior *
+(OPT) Salmi Nunes de Paula Junior **
 
 (OPT) Thalia Santos de Santana *******
 
@@ -353,7 +353,7 @@ Fernando Maciel da Silva *
 
 Gleyson Israel Alves ****
 
-(OK) Gusttavo Nunes Gomes ****************
+(OK) Gusttavo Nunes Gomes *****************
 
 Heitor de Souza Oliveira *
 
@@ -383,7 +383,7 @@ Marcos Antonio Arriel Rodrigues ****-
 
 (OK) Paulo Henrique Rodrigues Araujo *************
 
-(OK) Salmi Nunes de Paula Junior *************************
+(OK) Salmi Nunes de Paula Junior **************************
 
 (OK) Thalia Santos de Santana **************
 
