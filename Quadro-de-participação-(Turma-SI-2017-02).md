@@ -112,7 +112,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Jônatas de Souza Rezende ***
 
-(OPT) Jonathan Silvestre Sousa ***
+(OPT) Jonathan Silvestre Sousa ****
 
 (OPT) José Gilvan Jacinto Júnior
 
