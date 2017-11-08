@@ -291,7 +291,7 @@ Fernando Maciel da Silva */-
 
 Gleyson Israel Alves ********/
 
-(OK) Gusttavo Nunes Gomes *********************
+(OK) Gusttavo Nunes Gomes ***********************
 
 Heitor de Souza Oliveira
 
@@ -299,7 +299,7 @@ Heitor de Souza Oliveira
 
 (OK) Ígor Justino Rodrigues ****************
 
-Jeferson Rossini Ferreira Lourenço ****
+Jeferson Rossini Ferreira Lourenço ******
 
 (OK) Jônatas de Souza Rezende *************
 
@@ -307,15 +307,15 @@ Jonathan Silvestre Sousa ***--
 
 (OK) José Gilvan Jacinto Júnior ***********
 
-Lara Caroline Damaceno Faria ****
+Lara Caroline Damaceno Faria ******
 
 Lucas Pereira de Azevedo ******
 
-(OK) Luciano de Carvalho Borba **************/
+(OK) Luciano de Carvalho Borba ****************/
 
 Maciele Xavier Rodrigues ********-
 
-Macilon Arruda Peixoto *********
+(OK) Macilon Arruda Peixoto ***********
 
 Marcos Antonio Arriel Rodrigues **
 
@@ -353,7 +353,7 @@ Fernando Maciel da Silva *
 
 Gleyson Israel Alves ****
 
-(OK) Gusttavo Nunes Gomes ******************
+(OK) Gusttavo Nunes Gomes *******************
 
 Heitor de Souza Oliveira *
 
@@ -361,7 +361,7 @@ Ianka Talita Bastos de Assis *******
 
 (OK) Ígor Justino Rodrigues *************
 
-Jeferson Rossini Ferreira Lourenço *****
+Jeferson Rossini Ferreira Lourenço ******
 
 (OK) Jônatas de Souza Rezende ***********
 
@@ -369,15 +369,15 @@ Jonathan Silvestre Sousa ******
 
 José Gilvan Jacinto Júnior **-
 
-Lara Caroline Damaceno Faria ******
+Lara Caroline Damaceno Faria *******
 
 Lucas Pereira de Azevedo ********
 
-Luciano de Carvalho Borba ****
+Luciano de Carvalho Borba *****
 
 Maciele Xavier Rodrigues *****-
 
-Macilon Arruda Peixoto ***
+Macilon Arruda Peixoto ****
 
 Marcos Antonio Arriel Rodrigues ****-
 
