@@ -30,7 +30,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Davi Ildeu de Faria ********----
 
-(OK) Eduardo de Oliveira Silva **************
+(OK) Eduardo de Oliveira Silva *****************
 
 (OPT) Fernando Maciel da Silva ***//-
 
@@ -46,7 +46,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jeferson Rossini Ferreira Lourenço ************----
 
-(OK) Jônatas de Souza Rezende **************
+(OK) Jônatas de Souza Rezende *****************
 
 (OK) Jonathan Silvestre Sousa *********------
 
@@ -54,11 +54,11 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Lara Caroline Damaceno Faria *************
 
-(OK) Lucas Pereira de Azevedo ***************--
+(OK) Lucas Pereira de Azevedo ******************--
 
 (OK) Luciano de Carvalho Borba ********//-----
 
-(OK) Maciele Xavier Rodrigues *********---
+(OK) Maciele Xavier Rodrigues ************---
 
 (OK) Macilon Arruda Peixoto ***********///--
 
@@ -347,7 +347,7 @@ Brener Gomes de Jesus ***---
 
 Davi Ildeu de Faria *****-
 
-Eduardo de Oliveira Silva *****
+Eduardo de Oliveira Silva ******
 
 Fernando Maciel da Silva *
 
@@ -363,7 +363,7 @@ Ianka Talita Bastos de Assis *******
 
 Jeferson Rossini Ferreira Lourenço ******
 
-(OK) Jônatas de Souza Rezende ***********
+(OK) Jônatas de Souza Rezende ************
 
 Jonathan Silvestre Sousa ******
 
@@ -371,11 +371,11 @@ José Gilvan Jacinto Júnior **-
 
 Lara Caroline Damaceno Faria *******
 
-Lucas Pereira de Azevedo ********
+Lucas Pereira de Azevedo *********
 
 Luciano de Carvalho Borba *****
 
-Maciele Xavier Rodrigues *****-
+Maciele Xavier Rodrigues ******-
 
 Macilon Arruda Peixoto ****
 
