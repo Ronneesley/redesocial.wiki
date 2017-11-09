@@ -26,7 +26,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Brener Gomes de Jesus ********/------
 
-(OK) Daniel Moreira Cardoso *************
+(OK) Daniel Moreira Cardoso ****************
 
 (OK) Davi Ildeu de Faria ********----
 
@@ -36,7 +36,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Gleyson Israel Alves *********-
 
-(OK) Gusttavo Nunes Gomes *****************
+(OK) Gusttavo Nunes Gomes ********************
 
 (OK) Heitor de Souza Oliveira **----------------
 
@@ -44,7 +44,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ígor Justino Rodrigues ******************
 
-(OK) Jeferson Rossini Ferreira Lourenço ************----
+(OK) Jeferson Rossini Ferreira Lourenço ***************----
 
 (OK) Jônatas de Souza Rezende *****************
 
@@ -64,13 +64,13 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Marcos Antonio Arriel Rodrigues *****//-----
 
-(OK) Paulo Henrique Rodrigues Araujo ************
+(OK) Paulo Henrique Rodrigues Araujo ***************
 
 (OK) Salmi Nunes de Paula Junior ********************
 
 (OK) Thalia Santos de Santana ************
 
-(OPT) Warley Rodrigues de Andrade **-
+(OPT) Warley Rodrigues de Andrade *****-
 
 (OPT) Wesley Morais Felix *****
 
@@ -155,7 +155,7 @@ Anny Karoliny Moraes Ribeiro /
 
 Brener Gomes de Jesus **
 
-Daniel Moreira Cardoso ***
+Daniel Moreira Cardoso ******
 
 (OPT) Davi Ildeu de Faria *
 
@@ -165,7 +165,7 @@ Fernando Maciel da Silva *---
 
 (OPT) Gleyson Israel Alves *
 
-Gusttavo Nunes Gomes *********
+Gusttavo Nunes Gomes ************
 
 Heitor de Souza Oliveira ---
 
@@ -173,7 +173,7 @@ Heitor de Souza Oliveira ---
 
 Ígor Justino Rodrigues **
 
-Jeferson Rossini Ferreira Lourenço **
+Jeferson Rossini Ferreira Lourenço *****
 
 Jônatas de Souza Rezende *******
 
@@ -193,13 +193,13 @@ Lara Caroline Damaceno Faria ***
 
 Marcos Antonio Arriel Rodrigues ******
 
-(OK) Paulo Henrique Rodrigues Araujo ************
+(OK) Paulo Henrique Rodrigues Araujo ***************
 
 (OK) Salmi Nunes de Paula Junior **********
 
 Thalia Santos de Santana ********
 
-(OPT) Warley Rodrigues de Andrade *
+(OPT) Warley Rodrigues de Andrade ****
 
 Wesley Morais Felix *
 
@@ -218,7 +218,7 @@ Willian Wallace de Matteus Silva ***
 
 (OK) Brener Gomes de Jesus ******-----
 
-(OK) Daniel Moreira Cardoso ************
+(OK) Daniel Moreira Cardoso ***************
 
 (OK) Davi Ildeu de Faria *****************
 
@@ -228,7 +228,7 @@ Fernando Maciel da Silva -----
 
 Gleyson Israel Alves *-----
 
-(OK) Gusttavo Nunes Gomes ***************
+(OK) Gusttavo Nunes Gomes ******************
 
 Heitor de Souza Oliveira
 
@@ -236,7 +236,7 @@ Heitor de Souza Oliveira
 
 Ígor Justino Rodrigues **
 
-Jeferson Rossini Ferreira Lourenço *********
+Jeferson Rossini Ferreira Lourenço ************
 
 (OK) Jônatas de Souza Rezende ***********
 
@@ -256,13 +256,13 @@ Macilon Arruda Peixoto ***
 
 (OK) Marcos Antonio Arriel Rodrigues ********--
 
-Paulo Henrique Rodrigues Araujo ********
+(OK) Paulo Henrique Rodrigues Araujo ***********
 
 Salmi Nunes de Paula Junior *********
 
 (OK) Thalia Santos de Santana **********
 
-Warley Rodrigues de Andrade ******
+Warley Rodrigues de Andrade *********
 
 Wesley Morais Felix ******
 
@@ -343,7 +343,7 @@ Anny Karoliny Moraes Ribeiro ******-
 
 Brener Gomes de Jesus ***---
 
-(OK) Daniel Moreira Cardoso ***********
+(OK) Daniel Moreira Cardoso ************
 
 Davi Ildeu de Faria *****-
 
@@ -353,7 +353,7 @@ Fernando Maciel da Silva *
 
 Gleyson Israel Alves ****
 
-(OK) Gusttavo Nunes Gomes *******************
+(OK) Gusttavo Nunes Gomes ********************
 
 Heitor de Souza Oliveira *
 
@@ -361,7 +361,7 @@ Ianka Talita Bastos de Assis *******
 
 (OK) Ígor Justino Rodrigues *************
 
-Jeferson Rossini Ferreira Lourenço ******
+Jeferson Rossini Ferreira Lourenço *******
 
 (OK) Jônatas de Souza Rezende ************
 
@@ -381,13 +381,13 @@ Macilon Arruda Peixoto ****
 
 Marcos Antonio Arriel Rodrigues ****-
 
-(OK) Paulo Henrique Rodrigues Araujo *************
+(OK) Paulo Henrique Rodrigues Araujo **************
 
 (OK) Salmi Nunes de Paula Junior ****************************
 
 (OK) Thalia Santos de Santana **************
 
-Warley Rodrigues de Andrade ****
+Warley Rodrigues de Andrade *****
 
 Wesley Morais Felix ***
 
