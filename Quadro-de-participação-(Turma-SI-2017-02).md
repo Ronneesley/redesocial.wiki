@@ -84,7 +84,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Adallberto Lucena Moura ****
  
-(OK) Andrey Silva Ribeiro **********
+(OK) Andrey Silva Ribeiro ***********
 
 (OPT) Anny Karoliny Moraes Ribeiro **-
 
@@ -132,7 +132,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Salmi Nunes de Paula Junior *****
 
-(OPT) Thalia Santos de Santana *******
+(OPT) Thalia Santos de Santana ********
 
 (OPT) Warley Rodrigues de Andrade */
 
@@ -337,7 +337,7 @@ Willian Wallace de Matteus Silva ****
 
 Adallberto Lucena Moura *******-
  
-(OK) Andrey Silva Ribeiro ***************
+(OK) Andrey Silva Ribeiro ****************
 
 Anny Karoliny Moraes Ribeiro ******-
 
@@ -385,7 +385,7 @@ Marcos Antonio Arriel Rodrigues ****-
 
 (OK) Salmi Nunes de Paula Junior ************************************
 
-(OK) Thalia Santos de Santana **************
+(OK) Thalia Santos de Santana ***************
 
 Warley Rodrigues de Andrade ******
 
