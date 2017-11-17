@@ -122,7 +122,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Luciano de Carvalho Borba ****
 
-(OPT) Maciele Xavier Rodrigues ****
+(OK) Maciele Xavier Rodrigues ****----------
 
 (OPT) Macilon Arruda Peixoto **
 
@@ -136,7 +136,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Warley Rodrigues de Andrade */
 
-(OPT) Wesley Morais Felix **
+(OK) Wesley Morais Felix **----------
 
 (OPT) Willian Wallace de Matteus Silva ****
 
@@ -375,7 +375,7 @@ Lucas Pereira de Azevedo **********
 
 Luciano de Carvalho Borba ******
 
-Maciele Xavier Rodrigues *******-
+Maciele Xavier Rodrigues *******--
 
 Macilon Arruda Peixoto *****
 
@@ -389,6 +389,6 @@ Marcos Antonio Arriel Rodrigues ****-
 
 Warley Rodrigues de Andrade ******
 
-Wesley Morais Felix ***
+Wesley Morais Felix ***-
 
 (OK) Willian Wallace de Matteus Silva **************
