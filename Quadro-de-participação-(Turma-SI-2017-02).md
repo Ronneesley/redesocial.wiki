@@ -84,7 +84,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Adallberto Lucena Moura ****
  
-(OK) Andrey Silva Ribeiro ***********
+(OK) Andrey Silva Ribeiro ****************
 
 (OPT) Anny Karoliny Moraes Ribeiro **-
 
@@ -100,7 +100,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Gleyson Israel Alves ***
 
-(OPT) Gusttavo Nunes Gomes ******
+(OK) Gusttavo Nunes Gomes ***********
 
 (DES) Heitor de Souza Oliveira *-----
 
@@ -124,7 +124,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Maciele Xavier Rodrigues ****----------
 
-(OPT) Macilon Arruda Peixoto **
+(OPT) Macilon Arruda Peixoto *******
 
 (OPT) Marcos Antonio Arriel Rodrigues **
 
@@ -132,7 +132,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Salmi Nunes de Paula Junior *****
 
-(OPT) Thalia Santos de Santana ********
+(OK) Thalia Santos de Santana *************
 
 (OPT) Warley Rodrigues de Andrade */
 
@@ -212,7 +212,7 @@ Willian Wallace de Matteus Silva ***
 
 (OK) Adallberto Lucena Moura ************
  
-(OK) Andrey Silva Ribeiro ********************
+(OK) Andrey Silva Ribeiro ******************************
 
 (OK) Anny Karoliny Moraes Ribeiro ***********
 
@@ -228,7 +228,7 @@ Fernando Maciel da Silva -----
 
 Gleyson Israel Alves *-----
 
-(OK) Gusttavo Nunes Gomes ******************
+(OK) Gusttavo Nunes Gomes ****************************
 
 Heitor de Souza Oliveira
 
@@ -252,7 +252,7 @@ Luciano de Carvalho Borba ******
 
 Maciele Xavier Rodrigues *****--
 
-Macilon Arruda Peixoto ***
+(OK) Macilon Arruda Peixoto *************
 
 (OK) Marcos Antonio Arriel Rodrigues ********--
 
@@ -260,7 +260,7 @@ Macilon Arruda Peixoto ***
 
 Salmi Nunes de Paula Junior *********
 
-(OK) Thalia Santos de Santana **********
+(OK) Thalia Santos de Santana ********************
 
 Warley Rodrigues de Andrade *********
 
@@ -337,7 +337,7 @@ Willian Wallace de Matteus Silva ****
 
 Adallberto Lucena Moura *******-
  
-(OK) Andrey Silva Ribeiro ****************
+(OK) Andrey Silva Ribeiro *****************
 
 Anny Karoliny Moraes Ribeiro ******-
 
@@ -353,7 +353,7 @@ Fernando Maciel da Silva *
 
 Gleyson Israel Alves *****
 
-(OK) Gusttavo Nunes Gomes ********************
+(OK) Gusttavo Nunes Gomes *********************
 
 Heitor de Souza Oliveira *
 
@@ -377,7 +377,7 @@ Luciano de Carvalho Borba ******
 
 Maciele Xavier Rodrigues *******--
 
-Macilon Arruda Peixoto *****
+Macilon Arruda Peixoto ******
 
 Marcos Antonio Arriel Rodrigues ****-
 
