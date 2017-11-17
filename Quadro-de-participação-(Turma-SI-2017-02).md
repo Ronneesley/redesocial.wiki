@@ -157,39 +157,39 @@ Brener Gomes de Jesus **
 
 Daniel Moreira Cardoso ******
 
-(OPT) Davi Ildeu de Faria *
+(OK) Davi Ildeu de Faria *******----
 
 (OPT) Eduardo de Oliveira Silva *
 
 Fernando Maciel da Silva *---
 
-(OPT) Gleyson Israel Alves *
+(OK) Gleyson Israel Alves *******----
 
 Gusttavo Nunes Gomes ************
 
 Heitor de Souza Oliveira ---
 
-(OPT) Ianka Talita Bastos de Assis *
+(OK) Ianka Talita Bastos de Assis *******----
 
 Ígor Justino Rodrigues **
 
 Jeferson Rossini Ferreira Lourenço *****
 
-Jônatas de Souza Rezende *******
+(OK) Jônatas de Souza Rezende *************----
 
 Jonathan Silvestre Sousa **---
 
-(OPT) José Gilvan Jacinto Júnior
+(OK) José Gilvan Jacinto Júnior ******----
 
 Lara Caroline Damaceno Faria ***
 
-(OPT) Lucas Pereira de Azevedo 
+(OK) Lucas Pereira de Azevedo ******----
 
-(OPT) Luciano de Carvalho Borba 
+(OK) Luciano de Carvalho Borba ******----
 
-(OPT) Maciele Xavier Rodrigues
+(OK) Maciele Xavier Rodrigues ******----
 
-(OPT) Macilon Arruda Peixoto
+(OK) Macilon Arruda Peixoto ******----
 
 Marcos Antonio Arriel Rodrigues ******
 
@@ -199,7 +199,7 @@ Marcos Antonio Arriel Rodrigues ******
 
 Thalia Santos de Santana ********
 
-(OPT) Warley Rodrigues de Andrade ****
+(OK) Warley Rodrigues de Andrade **********----
 
 Wesley Morais Felix *
 
@@ -345,39 +345,39 @@ Brener Gomes de Jesus ***---
 
 (OK) Daniel Moreira Cardoso ************
 
-Davi Ildeu de Faria *****-
+Davi Ildeu de Faria ******-
 
 Eduardo de Oliveira Silva ******
 
 Fernando Maciel da Silva *
 
-Gleyson Israel Alves ****
+Gleyson Israel Alves *****
 
 (OK) Gusttavo Nunes Gomes ********************
 
 Heitor de Souza Oliveira *
 
-Ianka Talita Bastos de Assis *******
+Ianka Talita Bastos de Assis ********
 
 (OK) Ígor Justino Rodrigues *************
 
 Jeferson Rossini Ferreira Lourenço *******
 
-(OK) Jônatas de Souza Rezende ************
+(OK) Jônatas de Souza Rezende *************
 
 Jonathan Silvestre Sousa **********
 
-José Gilvan Jacinto Júnior **-
+José Gilvan Jacinto Júnior ***-
 
 Lara Caroline Damaceno Faria *******
 
-Lucas Pereira de Azevedo *********
+Lucas Pereira de Azevedo **********
 
-Luciano de Carvalho Borba *****
+Luciano de Carvalho Borba ******
 
-Maciele Xavier Rodrigues ******-
+Maciele Xavier Rodrigues *******-
 
-Macilon Arruda Peixoto ****
+Macilon Arruda Peixoto *****
 
 Marcos Antonio Arriel Rodrigues ****-
 
@@ -387,7 +387,7 @@ Marcos Antonio Arriel Rodrigues ****-
 
 (OK) Thalia Santos de Santana **************
 
-Warley Rodrigues de Andrade *****
+Warley Rodrigues de Andrade ******
 
 Wesley Morais Felix ***
 
