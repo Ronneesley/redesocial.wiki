@@ -218,9 +218,9 @@ Wesley Morais Felix *
 
 (OK) Brener Gomes de Jesus ******-----
 
-(OK) Daniel Moreira Cardoso ***************
+(OK) Daniel Moreira Cardoso ******************
 
-(OK) Davi Ildeu de Faria *****************
+(OK) Davi Ildeu de Faria ********************
 
 (OK) Eduardo de Oliveira Silva ********-----
 
@@ -234,7 +234,7 @@ Heitor de Souza Oliveira
 
 (OK) Ianka Talita Bastos de Assis **********
 
-Ígor Justino Rodrigues **
+Ígor Justino Rodrigues *****
 
 Jeferson Rossini Ferreira Lourenço ************
 
@@ -248,7 +248,7 @@ Lara Caroline Damaceno Faria ******
 
 Lucas Pereira de Azevedo *******
 
-Luciano de Carvalho Borba ******
+Luciano de Carvalho Borba *********
 
 Maciele Xavier Rodrigues *****--
 
@@ -262,7 +262,7 @@ Salmi Nunes de Paula Junior *********
 
 (OK) Thalia Santos de Santana ********************
 
-Warley Rodrigues de Andrade *********
+(OK) Warley Rodrigues de Andrade ************
 
 Wesley Morais Felix ******
 
