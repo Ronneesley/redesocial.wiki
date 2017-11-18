@@ -151,11 +151,11 @@ Adallberto Lucena Moura **
  
 Andrey Silva Ribeiro ***
 
-Anny Karoliny Moraes Ribeiro /
+(OPT) Anny Karoliny Moraes Ribeiro /
 
 Brener Gomes de Jesus **
 
-Daniel Moreira Cardoso ******
+(OPT) Daniel Moreira Cardoso ******
 
 (OK) Davi Ildeu de Faria ***********
 
@@ -165,13 +165,13 @@ Fernando Maciel da Silva *---
 
 (OK) Gleyson Israel Alves ***********
 
-Gusttavo Nunes Gomes ************
+(OK) Gusttavo Nunes Gomes ************
 
-Heitor de Souza Oliveira ---
+(OK) Heitor de Souza Oliveira ---
 
 (OK) Ianka Talita Bastos de Assis ***********
 
-Ígor Justino Rodrigues **
+(OPT) Ígor Justino Rodrigues **
 
 Jeferson Rossini Ferreira Lourenço *****
 
@@ -181,7 +181,7 @@ Jonathan Silvestre Sousa **---
 
 (OK) José Gilvan Jacinto Júnior **********
 
-Lara Caroline Damaceno Faria ***
+(OPT) Lara Caroline Damaceno Faria ***
 
 (OK) Lucas Pereira de Azevedo **********
 
@@ -197,13 +197,13 @@ Marcos Antonio Arriel Rodrigues ******
 
 (OK) Salmi Nunes de Paula Junior **********
 
-Thalia Santos de Santana ********
+(OPT) Thalia Santos de Santana ********
 
 (OK) Warley Rodrigues de Andrade **************
 
 Wesley Morais Felix *
 
-Willian Wallace de Matteus Silva ***
+(OPT) Willian Wallace de Matteus Silva ***
 
 
 
