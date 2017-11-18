@@ -32,7 +32,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Eduardo de Oliveira Silva *****************
 
-(OPT) Fernando Maciel da Silva ***//-
+(OK) Fernando Maciel da Silva *************//-
 
 (OK) Gleyson Israel Alves *********-
 
@@ -70,9 +70,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Thalia Santos de Santana ************
 
-(OPT) Warley Rodrigues de Andrade *****-
+(OK) Warley Rodrigues de Andrade ***************-
 
-(OPT) Wesley Morais Felix *****
+(OK) Wesley Morais Felix ***************
 
 (OK) Willian Wallace de Matteus Silva ************
 
