@@ -301,7 +301,7 @@ Heitor de Souza Oliveira
 
 Jeferson Rossini Ferreira Lourenço ******
 
-(OK) Jônatas de Souza Rezende *************
+(OK) Jônatas de Souza Rezende **************
 
 Jonathan Silvestre Sousa ***--
 
@@ -309,7 +309,7 @@ Jonathan Silvestre Sousa ***--
 
 Lara Caroline Damaceno Faria ******
 
-Lucas Pereira de Azevedo ******
+Lucas Pereira de Azevedo *******
 
 (OK) Luciano de Carvalho Borba ****************/
 
@@ -363,7 +363,7 @@ Ianka Talita Bastos de Assis ********
 
 Jeferson Rossini Ferreira Lourenço *******
 
-(OK) Jônatas de Souza Rezende *************
+(OK) Jônatas de Souza Rezende **************
 
 Jonathan Silvestre Sousa **********
 
@@ -371,7 +371,7 @@ José Gilvan Jacinto Júnior ***-
 
 Lara Caroline Damaceno Faria *******
 
-Lucas Pereira de Azevedo **********
+(OK) Lucas Pereira de Azevedo ***********
 
 Luciano de Carvalho Borba ******
 
