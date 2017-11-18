@@ -281,13 +281,13 @@ Andrey Silva Ribeiro ****
 
 (OK) Brener Gomes de Jesus **/--------
 
-Daniel Moreira Cardoso ***
+(OK) Daniel Moreira Cardoso ************* 
 
-Davi Ildeu de Faria *
+(OK) Davi Ildeu de Faria ***********
 
 (OK) Eduardo de Oliveira Silva ************
 
-Fernando Maciel da Silva */-
+(OK) Fernando Maciel da Silva ***********/-
 
 Gleyson Israel Alves ********/
 
@@ -317,9 +317,9 @@ Maciele Xavier Rodrigues ********-
 
 (OK) Macilon Arruda Peixoto ***********
 
-Marcos Antonio Arriel Rodrigues **
+(OK) Marcos Antonio Arriel Rodrigues ************
 
-Paulo Henrique Rodrigues Araujo ***
+(OK) Paulo Henrique Rodrigues Araujo *************
 
 Salmi Nunes de Paula Junior *******
 
