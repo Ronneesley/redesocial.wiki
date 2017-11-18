@@ -82,15 +82,15 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Design/construção das páginas
 
-(OPT) Adallberto Lucena Moura ****
+(OPT) Adallberto Lucena Moura *********
  
-(OK) Andrey Silva Ribeiro *****************
+(OK) Andrey Silva Ribeiro **********************
 
 (OPT) Anny Karoliny Moraes Ribeiro **-
 
 (OPT) Brener Gomes de Jesus *
 
-(OK) Daniel Moreira Cardoso ***********
+(OK) Daniel Moreira Cardoso ****************
 
 (OK) Davi Ildeu de Faria *******----
 
@@ -104,7 +104,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (DES) Heitor de Souza Oliveira *-----
 
-(OPT) Ianka Talita Bastos de Assis ******
+(OK) Ianka Talita Bastos de Assis ***********
 
 (OK) Ígor Justino Rodrigues ********************
 
@@ -112,15 +112,15 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Jônatas de Souza Rezende ******
 
-(OPT) Jonathan Silvestre Sousa ****
+(OPT) Jonathan Silvestre Sousa *********
 
 (OPT) José Gilvan Jacinto Júnior *****
 
-(OPT) Lara Caroline Damaceno Faria ****
+(OPT) Lara Caroline Damaceno Faria *********
 
 (OPT) Lucas Pereira de Azevedo ********
 
-(OPT) Luciano de Carvalho Borba ****
+(OPT) Luciano de Carvalho Borba *********
 
 (OK) Maciele Xavier Rodrigues ****----------
 
@@ -128,17 +128,17 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Marcos Antonio Arriel Rodrigues **
 
-(OPT) Paulo Henrique Rodrigues Araujo ********
+(OK) Paulo Henrique Rodrigues Araujo *************
 
 (OPT) Salmi Nunes de Paula Junior ******
 
-(OK) Thalia Santos de Santana *************
+(OK) Thalia Santos de Santana ******************
 
 (OPT) Warley Rodrigues de Andrade */
 
 (OK) Wesley Morais Felix **----------
 
-(OPT) Willian Wallace de Matteus Silva ******
+(OK) Willian Wallace de Matteus Silva ***********
 
 
 
