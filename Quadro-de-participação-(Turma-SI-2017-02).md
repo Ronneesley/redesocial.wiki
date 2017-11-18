@@ -90,13 +90,13 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Brener Gomes de Jesus *
 
-(OPT) Daniel Moreira Cardoso ******
+(OK) Daniel Moreira Cardoso ***********
 
-(OPT) Davi Ildeu de Faria **----
+(OK) Davi Ildeu de Faria *******----
 
 (OPT) Eduardo de Oliveira Silva *
 
-(OPT) Fernando Maciel da Silva ***
+(OPT) Fernando Maciel da Silva ********
 
 (OPT) Gleyson Israel Alves ***
 
@@ -106,7 +106,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Ianka Talita Bastos de Assis ******
 
-(OK) Ígor Justino Rodrigues ***************
+(OK) Ígor Justino Rodrigues ********************
 
 (OPT) Jeferson Rossini Ferreira Lourenço *******
 
@@ -114,7 +114,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Jonathan Silvestre Sousa ****
 
-(OPT) José Gilvan Jacinto Júnior
+(OPT) José Gilvan Jacinto Júnior *****
 
 (OPT) Lara Caroline Damaceno Faria ****
 
@@ -128,7 +128,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Marcos Antonio Arriel Rodrigues **
 
-(OPT) Paulo Henrique Rodrigues Araujo ***
+(OPT) Paulo Henrique Rodrigues Araujo ********
 
 (OPT) Salmi Nunes de Paula Junior ******
 
@@ -155,13 +155,13 @@ Andrey Silva Ribeiro ***
 
 Brener Gomes de Jesus **
 
-(OK) Daniel Moreira Cardoso ****************
+(OK) Daniel Moreira Cardoso *****************
 
-(OK) Davi Ildeu de Faria *********************
+(OK) Davi Ildeu de Faria **********************
 
 (OPT) Eduardo de Oliveira Silva *
 
-Fernando Maciel da Silva *---
+Fernando Maciel da Silva **---
 
 (OK) Gleyson Israel Alves ***********
 
@@ -171,7 +171,7 @@ Fernando Maciel da Silva *---
 
 (OK) Ianka Talita Bastos de Assis ***********
 
-(OK) Ígor Justino Rodrigues ************
+(OK) Ígor Justino Rodrigues *************
 
 Jeferson Rossini Ferreira Lourenço *****
 
@@ -179,7 +179,7 @@ Jeferson Rossini Ferreira Lourenço *****
 
 Jonathan Silvestre Sousa **---
 
-(OK) José Gilvan Jacinto Júnior **********
+(OK) José Gilvan Jacinto Júnior ***********
 
 (OPT) Lara Caroline Damaceno Faria ***
 
@@ -193,7 +193,7 @@ Jonathan Silvestre Sousa **---
 
 Marcos Antonio Arriel Rodrigues ******
 
-(OK) Paulo Henrique Rodrigues Araujo ***************
+(OK) Paulo Henrique Rodrigues Araujo ****************
 
 (OK) Salmi Nunes de Paula Junior **********
 
@@ -218,13 +218,13 @@ Wesley Morais Felix *
 
 (OK) Brener Gomes de Jesus ******-----
 
-(OK) Daniel Moreira Cardoso ******************
+(OK) Daniel Moreira Cardoso ********************
 
-(OK) Davi Ildeu de Faria ********************
+(OK) Davi Ildeu de Faria **********************
 
 (OK) Eduardo de Oliveira Silva ********-----
 
-Fernando Maciel da Silva -----
+Fernando Maciel da Silva **-----
 
 Gleyson Israel Alves *-----
 
@@ -234,7 +234,7 @@ Heitor de Souza Oliveira
 
 (OK) Ianka Talita Bastos de Assis **********
 
-Ígor Justino Rodrigues *****
+Ígor Justino Rodrigues *******
 
 Jeferson Rossini Ferreira Lourenço ************
 
@@ -242,7 +242,7 @@ Jeferson Rossini Ferreira Lourenço ************
 
 Jonathan Silvestre Sousa **
 
-José Gilvan Jacinto Júnior ***--
+José Gilvan Jacinto Júnior *****--
 
 Lara Caroline Damaceno Faria ******
 
@@ -256,7 +256,7 @@ Maciele Xavier Rodrigues *****--
 
 (OK) Marcos Antonio Arriel Rodrigues ********--
 
-(OK) Paulo Henrique Rodrigues Araujo ***********
+(OK) Paulo Henrique Rodrigues Araujo *************
 
 Salmi Nunes de Paula Junior *********
 
