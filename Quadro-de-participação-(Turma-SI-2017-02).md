@@ -273,63 +273,63 @@ Willian Wallace de Matteus Silva ********
 
 # Documentação
 
-Adallberto Lucena Moura ***
+Adallberto Lucena Moura *****
  
-Andrey Silva Ribeiro ****
+Andrey Silva Ribeiro ******
 
-(OK) Anny Karoliny Moraes Ribeiro ************
+(OK) Anny Karoliny Moraes Ribeiro **************
 
-(OK) Brener Gomes de Jesus **/--------
+(OK) Brener Gomes de Jesus ****/--------
 
-(OK) Daniel Moreira Cardoso ************* 
+(OK) Daniel Moreira Cardoso ***************
 
-(OK) Davi Ildeu de Faria ***********
+(OK) Davi Ildeu de Faria *************
 
-(OK) Eduardo de Oliveira Silva ************
+(OK) Eduardo de Oliveira Silva **************
 
-(OK) Fernando Maciel da Silva ***********/-
+(OK) Fernando Maciel da Silva *************/-
 
-Gleyson Israel Alves ********/
+(OK) Gleyson Israel Alves **********/
 
-(OK) Gusttavo Nunes Gomes ***********************
+(OK) Gusttavo Nunes Gomes *************************
 
-Heitor de Souza Oliveira
+(OK) Heitor de Souza Oliveira 
 
-(OK) Ianka Talita Bastos de Assis ***************/
+(OK) Ianka Talita Bastos de Assis *****************/
 
-(OK) Ígor Justino Rodrigues ****************
+(OK) Ígor Justino Rodrigues ******************
 
-Jeferson Rossini Ferreira Lourenço ******
+Jeferson Rossini Ferreira Lourenço ********
 
-(OK) Jônatas de Souza Rezende ***************
+(OK) Jônatas de Souza Rezende *****************
 
-Jonathan Silvestre Sousa ***--
+Jonathan Silvestre Sousa *****--
 
-(OK) José Gilvan Jacinto Júnior ***********
+(OK) José Gilvan Jacinto Júnior *************
 
-Lara Caroline Damaceno Faria ******
+Lara Caroline Damaceno Faria ********
 
-Lucas Pereira de Azevedo ********
+(OK) Lucas Pereira de Azevedo **********
 
-(OK) Luciano de Carvalho Borba ****************/
+(OK) Luciano de Carvalho Borba ******************/
 
-Maciele Xavier Rodrigues ********-
+(OK) Maciele Xavier Rodrigues **********-
 
-(OK) Macilon Arruda Peixoto ***********
+(OK) Macilon Arruda Peixoto *************
 
-(OK) Marcos Antonio Arriel Rodrigues ************
+(OK) Marcos Antonio Arriel Rodrigues **************
 
-(OK) Paulo Henrique Rodrigues Araujo *************
+(OK) Paulo Henrique Rodrigues Araujo ***************
 
-Salmi Nunes de Paula Junior *******
+Salmi Nunes de Paula Junior *********
 
-(OK) Thalia Santos de Santana ***************
+(OK) Thalia Santos de Santana *****************
 
-(OK) Warley Rodrigues de Andrade ***********************/
+(OK) Warley Rodrigues de Andrade *************************/
 
-Wesley Morais Felix ----
+Wesley Morais Felix **----
 
-Willian Wallace de Matteus Silva ****
+Willian Wallace de Matteus Silva ******
 
 
 
