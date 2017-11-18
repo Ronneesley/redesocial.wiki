@@ -110,7 +110,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Jeferson Rossini Ferreira Lourenço ******
 
-(OPT) Jônatas de Souza Rezende ***
+(OPT) Jônatas de Souza Rezende ******
 
 (OPT) Jonathan Silvestre Sousa ****
 
@@ -118,7 +118,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Lara Caroline Damaceno Faria ****
 
-(OPT) Lucas Pereira de Azevedo *****
+(OPT) Lucas Pereira de Azevedo ********
 
 (OPT) Luciano de Carvalho Borba ****
 
@@ -363,7 +363,7 @@ Ianka Talita Bastos de Assis ********
 
 Jeferson Rossini Ferreira Lourenço *******
 
-(OK) Jônatas de Souza Rezende ***************
+(OK) Jônatas de Souza Rezende ******************
 
 Jonathan Silvestre Sousa **********
 
@@ -371,7 +371,7 @@ José Gilvan Jacinto Júnior ***-
 
 Lara Caroline Damaceno Faria *******
 
-(OK) Lucas Pereira de Azevedo ************
+(OK) Lucas Pereira de Azevedo ***************
 
 Luciano de Carvalho Borba ******
 
