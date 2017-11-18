@@ -155,9 +155,9 @@ Andrey Silva Ribeiro ***
 
 Brener Gomes de Jesus **
 
-(OPT) Daniel Moreira Cardoso ******
+(OK) Daniel Moreira Cardoso ****************
 
-(OK) Davi Ildeu de Faria ***********
+(OK) Davi Ildeu de Faria *********************
 
 (OPT) Eduardo de Oliveira Silva *
 
@@ -171,7 +171,7 @@ Fernando Maciel da Silva *---
 
 (OK) Ianka Talita Bastos de Assis ***********
 
-(OPT) Ígor Justino Rodrigues **
+(OK) Ígor Justino Rodrigues ************
 
 Jeferson Rossini Ferreira Lourenço *****
 
@@ -185,7 +185,7 @@ Jonathan Silvestre Sousa **---
 
 (OK) Lucas Pereira de Azevedo **********
 
-(OK) Luciano de Carvalho Borba **********
+(OK) Luciano de Carvalho Borba ********************
 
 (OK) Maciele Xavier Rodrigues **********
 
@@ -199,7 +199,7 @@ Marcos Antonio Arriel Rodrigues ******
 
 (OPT) Thalia Santos de Santana ********
 
-(OK) Warley Rodrigues de Andrade **************
+(OK) Warley Rodrigues de Andrade ************************
 
 Wesley Morais Felix *
 
@@ -343,9 +343,9 @@ Anny Karoliny Moraes Ribeiro ******-
 
 Brener Gomes de Jesus ***---
 
-(OK) Daniel Moreira Cardoso ************
+(OK) Daniel Moreira Cardoso *************
 
-Davi Ildeu de Faria ******-
+Davi Ildeu de Faria *******-
 
 Eduardo de Oliveira Silva ******
 
@@ -359,7 +359,7 @@ Heitor de Souza Oliveira *
 
 Ianka Talita Bastos de Assis ********
 
-(OK) Ígor Justino Rodrigues *************
+(OK) Ígor Justino Rodrigues **************
 
 Jeferson Rossini Ferreira Lourenço ********
 
@@ -373,7 +373,7 @@ Lara Caroline Damaceno Faria *******
 
 (OK) Lucas Pereira de Azevedo ***************
 
-Luciano de Carvalho Borba ******
+Luciano de Carvalho Borba *******
 
 Maciele Xavier Rodrigues *******--
 
@@ -389,6 +389,6 @@ Marcos Antonio Arriel Rodrigues ****-
 
 Warley Rodrigues de Andrade ******
 
-Wesley Morais Felix ***-
+Wesley Morais Felix ****-
 
 (OK) Willian Wallace de Matteus Silva ***************
