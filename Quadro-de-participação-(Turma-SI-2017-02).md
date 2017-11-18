@@ -283,7 +283,7 @@ Andrey Silva Ribeiro ****
 
 Daniel Moreira Cardoso ***
 
-Davi Ildeu de Faria
+Davi Ildeu de Faria *
 
 (OK) Eduardo de Oliveira Silva ************
 
