@@ -147,13 +147,13 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Banco de dados
 
-Adallberto Lucena Moura **
+(OPT) Adallberto Lucena Moura **
  
-Andrey Silva Ribeiro ***
+(OPT) Andrey Silva Ribeiro ***
 
 (OPT) Anny Karoliny Moraes Ribeiro /
 
-Brener Gomes de Jesus **
+(OPT) Brener Gomes de Jesus **
 
 (OK) Daniel Moreira Cardoso *****************
 
@@ -161,7 +161,7 @@ Brener Gomes de Jesus **
 
 (OPT) Eduardo de Oliveira Silva *
 
-Fernando Maciel da Silva **---
+(OPT) Fernando Maciel da Silva **---
 
 (OK) Gleyson Israel Alves ***********
 
@@ -173,11 +173,11 @@ Fernando Maciel da Silva **---
 
 (OK) Ígor Justino Rodrigues *************
 
-Jeferson Rossini Ferreira Lourenço *****
+(OPT) Jeferson Rossini Ferreira Lourenço *****
 
 (OK) Jônatas de Souza Rezende *****************
 
-Jonathan Silvestre Sousa **---
+(OPT) Jonathan Silvestre Sousa **---
 
 (OK) José Gilvan Jacinto Júnior ***********
 
@@ -191,7 +191,7 @@ Jonathan Silvestre Sousa **---
 
 (OK) Macilon Arruda Peixoto **********
 
-Marcos Antonio Arriel Rodrigues ******
+(OPT) Marcos Antonio Arriel Rodrigues ******
 
 (OK) Paulo Henrique Rodrigues Araujo ****************
 
@@ -201,7 +201,7 @@ Marcos Antonio Arriel Rodrigues ******
 
 (OK) Warley Rodrigues de Andrade ************************
 
-Wesley Morais Felix *
+(OPT) Wesley Morais Felix *
 
 (OPT) Willian Wallace de Matteus Silva ***
 
