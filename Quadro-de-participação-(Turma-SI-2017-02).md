@@ -84,7 +84,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Adallberto Lucena Moura ****
  
-(OK) Andrey Silva Ribeiro ****************
+(OK) Andrey Silva Ribeiro *****************
 
 (OPT) Anny Karoliny Moraes Ribeiro **-
 
@@ -108,7 +108,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ígor Justino Rodrigues ***************
 
-(OPT) Jeferson Rossini Ferreira Lourenço ******
+(OPT) Jeferson Rossini Ferreira Lourenço *******
 
 (OPT) Jônatas de Souza Rezende ******
 
@@ -337,7 +337,7 @@ Willian Wallace de Matteus Silva ****
 
 Adallberto Lucena Moura *******-
  
-(OK) Andrey Silva Ribeiro *****************
+(OK) Andrey Silva Ribeiro ******************
 
 Anny Karoliny Moraes Ribeiro ******-
 
@@ -361,7 +361,7 @@ Ianka Talita Bastos de Assis ********
 
 (OK) Ígor Justino Rodrigues *************
 
-Jeferson Rossini Ferreira Lourenço *******
+Jeferson Rossini Ferreira Lourenço ********
 
 (OK) Jônatas de Souza Rezende ******************
 
