@@ -48,7 +48,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jônatas de Souza Rezende *****************
 
-(OK) Jonathan Silvestre Sousa *************------
+(OK) Jonathan Silvestre Sousa **************------
 
 (OK) José Gilvan Jacinto Júnior *****-----------
 
@@ -66,7 +66,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Paulo Henrique Rodrigues Araujo ***************
 
-(OK) Salmi Nunes de Paula Junior ************************
+(OK) Salmi Nunes de Paula Junior *************************
 
 (OK) Thalia Santos de Santana ************
 
@@ -365,7 +365,7 @@ Jeferson Rossini Ferreira Lourenço ********
 
 (OK) Jônatas de Souza Rezende ******************
 
-Jonathan Silvestre Sousa **********
+Jonathan Silvestre Sousa ***********
 
 José Gilvan Jacinto Júnior ***-
 
@@ -383,7 +383,7 @@ Marcos Antonio Arriel Rodrigues ****-
 
 (OK) Paulo Henrique Rodrigues Araujo **************
 
-(OK) Salmi Nunes de Paula Junior *************************************
+(OK) Salmi Nunes de Paula Junior **************************************
 
 (OK) Thalia Santos de Santana ***************
 
