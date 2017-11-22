@@ -343,7 +343,7 @@ Anny Karoliny Moraes Ribeiro ******-
 
 Brener Gomes de Jesus ***---
 
-(OK) Daniel Moreira Cardoso *************
+(OK) Daniel Moreira Cardoso **************
 
 Davi Ildeu de Faria *******-
 
@@ -353,13 +353,13 @@ Fernando Maciel da Silva *
 
 Gleyson Israel Alves *****
 
-(OK) Gusttavo Nunes Gomes *********************
+(OK) Gusttavo Nunes Gomes **********************
 
 Heitor de Souza Oliveira *
 
-Ianka Talita Bastos de Assis ********
+Ianka Talita Bastos de Assis *********
 
-(OK) Ígor Justino Rodrigues **************
+(OK) Ígor Justino Rodrigues ***************
 
 Jeferson Rossini Ferreira Lourenço ********
 
@@ -385,7 +385,7 @@ Marcos Antonio Arriel Rodrigues ****-
 
 (OK) Salmi Nunes de Paula Junior **************************************
 
-(OK) Thalia Santos de Santana ***************
+(OK) Thalia Santos de Santana ****************
 
 Warley Rodrigues de Andrade ******
 
