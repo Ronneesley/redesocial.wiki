@@ -165,7 +165,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Gleyson Israel Alves ***********
 
-(OK) Gusttavo Nunes Gomes **********************
+(OK) Gusttavo Nunes Gomes ***************************
 
 (OK) Heitor de Souza Oliveira ---
 
@@ -177,7 +177,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jônatas de Souza Rezende *****************
 
-(OPT) Jonathan Silvestre Sousa **---
+(OK) Jonathan Silvestre Sousa *******---
 
 (OK) José Gilvan Jacinto Júnior ***********
 
@@ -195,7 +195,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Paulo Henrique Rodrigues Araujo ****************
 
-(OK) Salmi Nunes de Paula Junior **********
+(OK) Salmi Nunes de Paula Junior ***************
 
 (OPT) Thalia Santos de Santana ******************
 
@@ -203,7 +203,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Wesley Morais Felix *
 
-(OPT) Willian Wallace de Matteus Silva ***
+(OPT) Willian Wallace de Matteus Silva ********
 
 
 
@@ -228,7 +228,7 @@ Fernando Maciel da Silva **-----
 
 Gleyson Israel Alves *-----
 
-(OK) Gusttavo Nunes Gomes ********************************
+(OK) Gusttavo Nunes Gomes ***********************************
 
 Heitor de Souza Oliveira
 
@@ -240,7 +240,7 @@ Jeferson Rossini Ferreira Lourenço ************
 
 (OK) Jônatas de Souza Rezende ***********
 
-Jonathan Silvestre Sousa **
+Jonathan Silvestre Sousa *****
 
 José Gilvan Jacinto Júnior *****--
 
@@ -258,7 +258,7 @@ Maciele Xavier Rodrigues *****--
 
 (OK) Paulo Henrique Rodrigues Araujo *************
 
-Salmi Nunes de Paula Junior *********
+(OK) Salmi Nunes de Paula Junior ************
 
 (OK) Thalia Santos de Santana ************************
 
@@ -266,7 +266,7 @@ Salmi Nunes de Paula Junior *********
 
 Wesley Morais Felix ******
 
-Willian Wallace de Matteus Silva ********
+(OK) Willian Wallace de Matteus Silva ***********
 
 
 
@@ -291,7 +291,7 @@ Andrey Silva Ribeiro ******
 
 (OK) Gleyson Israel Alves **********/
 
-(OK) Gusttavo Nunes Gomes *************************
+(OK) Gusttavo Nunes Gomes ***********************************
 
 (OK) Heitor de Souza Oliveira 
 
@@ -303,7 +303,7 @@ Jeferson Rossini Ferreira Lourenço ********
 
 (OK) Jônatas de Souza Rezende *****************
 
-Jonathan Silvestre Sousa *****--
+(OK) Jonathan Silvestre Sousa ***************--
 
 (OK) José Gilvan Jacinto Júnior *************
 
@@ -321,7 +321,7 @@ Lara Caroline Damaceno Faria ********
 
 (OK) Paulo Henrique Rodrigues Araujo ***************
 
-Salmi Nunes de Paula Junior *********
+(OK) Salmi Nunes de Paula Junior *******************
 
 (OK) Thalia Santos de Santana *****************
 
@@ -329,7 +329,7 @@ Salmi Nunes de Paula Junior *********
 
 Wesley Morais Felix **----
 
-Willian Wallace de Matteus Silva ******
+(OK) Willian Wallace de Matteus Silva ****************
 
 
 
@@ -353,7 +353,7 @@ Fernando Maciel da Silva *
 
 Gleyson Israel Alves *****
 
-(OK) Gusttavo Nunes Gomes **********************
+(OK) Gusttavo Nunes Gomes ***********************
 
 Heitor de Souza Oliveira *
 
@@ -365,7 +365,7 @@ Jeferson Rossini Ferreira Lourenço ********
 
 (OK) Jônatas de Souza Rezende ******************
 
-Jonathan Silvestre Sousa ***********
+(OK) Jonathan Silvestre Sousa ************
 
 José Gilvan Jacinto Júnior ***-
 
@@ -383,7 +383,7 @@ Marcos Antonio Arriel Rodrigues ****-
 
 (OK) Paulo Henrique Rodrigues Araujo **************
 
-(OK) Salmi Nunes de Paula Junior **************************************
+(OK) Salmi Nunes de Paula Junior ***************************************
 
 (OK) Thalia Santos de Santana ****************
 
@@ -391,4 +391,4 @@ Warley Rodrigues de Andrade ******
 
 Wesley Morais Felix ****-
 
-(OK) Willian Wallace de Matteus Silva ****************
+(OK) Willian Wallace de Matteus Silva *****************
