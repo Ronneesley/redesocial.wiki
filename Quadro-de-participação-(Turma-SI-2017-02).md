@@ -155,7 +155,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Brener Gomes de Jesus **
 
-(OK) Daniel Moreira Cardoso *****************
+(OK) Daniel Moreira Cardoso ***************************
 
 (OK) Davi Ildeu de Faria **********************
 
@@ -165,13 +165,13 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Gleyson Israel Alves ***********
 
-(OK) Gusttavo Nunes Gomes ************
+(OK) Gusttavo Nunes Gomes **********************
 
 (OK) Heitor de Souza Oliveira ---
 
-(OK) Ianka Talita Bastos de Assis ***********
+(OK) Ianka Talita Bastos de Assis *********************
 
-(OK) Ígor Justino Rodrigues *************
+(OK) Ígor Justino Rodrigues ***********************
 
 (OPT) Jeferson Rossini Ferreira Lourenço *****
 
@@ -197,7 +197,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Salmi Nunes de Paula Junior **********
 
-(OPT) Thalia Santos de Santana ********
+(OPT) Thalia Santos de Santana ******************
 
 (OK) Warley Rodrigues de Andrade ************************
 
@@ -218,7 +218,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Brener Gomes de Jesus ******-----
 
-(OK) Daniel Moreira Cardoso ********************
+(OK) Daniel Moreira Cardoso ************************
 
 (OK) Davi Ildeu de Faria **********************
 
@@ -228,13 +228,13 @@ Fernando Maciel da Silva **-----
 
 Gleyson Israel Alves *-----
 
-(OK) Gusttavo Nunes Gomes ****************************
+(OK) Gusttavo Nunes Gomes ********************************
 
 Heitor de Souza Oliveira
 
-(OK) Ianka Talita Bastos de Assis **********
+(OK) Ianka Talita Bastos de Assis **************
 
-Ígor Justino Rodrigues *******
+(OK) Ígor Justino Rodrigues ***********
 
 Jeferson Rossini Ferreira Lourenço ************
 
@@ -260,7 +260,7 @@ Maciele Xavier Rodrigues *****--
 
 Salmi Nunes de Paula Junior *********
 
-(OK) Thalia Santos de Santana ********************
+(OK) Thalia Santos de Santana ************************
 
 (OK) Warley Rodrigues de Andrade ************
 
