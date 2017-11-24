@@ -88,7 +88,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Anny Karoliny Moraes Ribeiro ****************-
 
-(OPT) Brener Gomes de Jesus *
+(OPT) Brener Gomes de Jesus **
 
 (OK) Daniel Moreira Cardoso *****************************
 
