@@ -82,7 +82,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Design/construção das páginas
 
-(OK) Adallberto Lucena Moura **********************------
+(OK) Adallberto Lucena Moura **********************-------------
  
 (OK) Andrey Silva Ribeiro ***************************-
 
@@ -92,7 +92,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Daniel Moreira Cardoso *****************************
 
-(OK) Davi Ildeu de Faria **********--------------
+(OK) Davi Ildeu de Faria **********---------------------
 
 (OPT) Eduardo de Oliveira Silva ****
 
@@ -339,13 +339,13 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
  
 (OK) Andrey Silva Ribeiro ********************
 
-(OK) Anny Karoliny Moraes Ribeiro *********-
+(OK) Anny Karoliny Moraes Ribeiro *********--
 
 Brener Gomes de Jesus ***---
 
 (OK) Daniel Moreira Cardoso ****************
 
-(OK) Davi Ildeu de Faria *********-
+(OK) Davi Ildeu de Faria *********--
 
 Eduardo de Oliveira Silva ********
 
