@@ -28,7 +28,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Daniel Moreira Cardoso *****************
 
-(OK) Davi Ildeu de Faria ********----
+(OK) Davi Ildeu de Faria ***********----
 
 (OK) Eduardo de Oliveira Silva ********************
 
@@ -42,7 +42,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ianka Talita Bastos de Assis ***************
 
-(OK) Ígor Justino Rodrigues ******************
+(OK) Ígor Justino Rodrigues *********************
 
 (OK) Jeferson Rossini Ferreira Lourenço ***************----
 
@@ -56,7 +56,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Lucas Pereira de Azevedo ******************--
 
-(OK) Luciano de Carvalho Borba ********//-----
+(OK) Luciano de Carvalho Borba ***********//-----
 
 (OK) Maciele Xavier Rodrigues ************---
 
@@ -70,9 +70,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Thalia Santos de Santana ************
 
-(OK) Warley Rodrigues de Andrade ***************-
+(OK) Warley Rodrigues de Andrade ******************-
 
-(OK) Wesley Morais Felix ***************
+(OK) Wesley Morais Felix ******************
 
 (OK) Willian Wallace de Matteus Silva ************
 
@@ -157,7 +157,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Daniel Moreira Cardoso ***************************
 
-(OK) Davi Ildeu de Faria **********************
+(OK) Davi Ildeu de Faria *************************
 
 (OK) Eduardo de Oliveira Silva ***********
 
@@ -171,7 +171,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ianka Talita Bastos de Assis *********************
 
-(OK) Ígor Justino Rodrigues ***********************
+(OK) Ígor Justino Rodrigues **************************
 
 (OPT) Jeferson Rossini Ferreira Lourenço *****
 
@@ -185,7 +185,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Lucas Pereira de Azevedo **********
 
-(OK) Luciano de Carvalho Borba ********************
+(OK) Luciano de Carvalho Borba ***********************
 
 (OK) Maciele Xavier Rodrigues **********
 
@@ -199,9 +199,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Thalia Santos de Santana ******************
 
-(OK) Warley Rodrigues de Andrade ************************
+(OK) Warley Rodrigues de Andrade ***************************
 
-(OPT) Wesley Morais Felix *
+(OPT) Wesley Morais Felix ****
 
 (OPT) Willian Wallace de Matteus Silva ********
 
@@ -220,7 +220,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Daniel Moreira Cardoso ************************
 
-(OK) Davi Ildeu de Faria **********************
+(OK) Davi Ildeu de Faria *************************
 
 (OK) Eduardo de Oliveira Silva *************-----
 
@@ -234,7 +234,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ianka Talita Bastos de Assis **************
 
-(OK) Ígor Justino Rodrigues *************
+(OK) Ígor Justino Rodrigues ****************
 
 (OK) Jeferson Rossini Ferreira Lourenço **************
 
@@ -248,7 +248,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 Lucas Pereira de Azevedo *******
 
-Luciano de Carvalho Borba *********
+(OK) Luciano de Carvalho Borba ************
 
 Maciele Xavier Rodrigues *****--
 
@@ -262,9 +262,9 @@ Maciele Xavier Rodrigues *****--
 
 (OK) Thalia Santos de Santana ************************
 
-(OK) Warley Rodrigues de Andrade *******************
+(OK) Warley Rodrigues de Andrade **********************
 
-Wesley Morais Felix ******
+Wesley Morais Felix *********
 
 (OK) Willian Wallace de Matteus Silva ***********
 
@@ -345,7 +345,7 @@ Brener Gomes de Jesus ***---
 
 (OK) Daniel Moreira Cardoso ****************
 
-Davi Ildeu de Faria ********-
+Davi Ildeu de Faria *********-
 
 Eduardo de Oliveira Silva ********
 
@@ -359,7 +359,7 @@ Heitor de Souza Oliveira *
 
 Ianka Talita Bastos de Assis *********
 
-(OK) Ígor Justino Rodrigues ****************
+(OK) Ígor Justino Rodrigues *****************
 
 Jeferson Rossini Ferreira Lourenço *********
 
@@ -373,7 +373,7 @@ Lara Caroline Damaceno Faria ********
 
 (OK) Lucas Pereira de Azevedo ***************
 
-Luciano de Carvalho Borba *******
+Luciano de Carvalho Borba ********
 
 Maciele Xavier Rodrigues *******--
 
@@ -387,8 +387,8 @@ Marcos Antonio Arriel Rodrigues ****-
 
 (OK) Thalia Santos de Santana ****************
 
-Warley Rodrigues de Andrade ********
+Warley Rodrigues de Andrade *********
 
-Wesley Morais Felix ****-
+Wesley Morais Felix *****-
 
 (OK) Willian Wallace de Matteus Silva *****************
