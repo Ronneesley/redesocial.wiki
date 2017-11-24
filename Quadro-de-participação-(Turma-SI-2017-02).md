@@ -307,7 +307,7 @@ Jeferson Rossini Ferreira Lourenço ********
 
 (OK) José Gilvan Jacinto Júnior *************
 
-Lara Caroline Damaceno Faria ********
+Lara Caroline Damaceno Faria *********
 
 (OK) Lucas Pereira de Azevedo **********
 
