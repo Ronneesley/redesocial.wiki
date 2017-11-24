@@ -50,7 +50,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jonathan Silvestre Sousa **************/------
 
-(OK) José Gilvan Jacinto Júnior ********-----------
+(OK) José Gilvan Jacinto Júnior ********-----------------
 
 (OK) Lara Caroline Damaceno Faria ****************
 
