@@ -98,9 +98,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Fernando Maciel da Silva ******************
 
-(OPT) Gleyson Israel Alves *****-
+(OPT) Gleyson Israel Alves *****-----------
 
-(OK) Gusttavo Nunes Gomes ***********
+(OK) Gusttavo Nunes Gomes *********************
 
 (DES) Heitor de Souza Oliveira *-----
 
@@ -112,11 +112,11 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jônatas de Souza Rezende ****************
 
-(OPT) Jonathan Silvestre Sousa *********
+(OK) Jonathan Silvestre Sousa *********----------
 
 (OPT) José Gilvan Jacinto Júnior *****
 
-(OPT) Lara Caroline Damaceno Faria *********
+(OK) Lara Caroline Damaceno Faria *******************
 
 (OPT) Lucas Pereira de Azevedo ********
 
@@ -126,15 +126,15 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Macilon Arruda Peixoto *******
 
-(OPT) Marcos Antonio Arriel Rodrigues **
+(OK) Marcos Antonio Arriel Rodrigues **----------
 
-(OK) Paulo Henrique Rodrigues Araujo *************
+(OK) Paulo Henrique Rodrigues Araujo ***********************
 
 (OPT) Salmi Nunes de Paula Junior ******
 
 (OK) Thalia Santos de Santana ******************
 
-(OPT) Warley Rodrigues de Andrade ***/-
+(OK) Warley Rodrigues de Andrade ***/-----------
 
 (OK) Wesley Morais Felix **----------
 
