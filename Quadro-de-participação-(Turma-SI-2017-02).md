@@ -84,7 +84,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Adallberto Lucena Moura **********************
  
-(OK) Andrey Silva Ribeiro *************************
+(OK) Andrey Silva Ribeiro ***************************-
 
 (OK) Anny Karoliny Moraes Ribeiro ***************-
 
@@ -98,7 +98,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Fernando Maciel da Silva ******************
 
-(OPT) Gleyson Israel Alves ***
+(OPT) Gleyson Israel Alves *****-
 
 (OK) Gusttavo Nunes Gomes ***********
 
@@ -106,9 +106,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ianka Talita Bastos de Assis ***********
 
-(OK) Ígor Justino Rodrigues ********************
+(OK) Ígor Justino Rodrigues **********************-
 
-(OPT) Jeferson Rossini Ferreira Lourenço *******
+(OK) Jeferson Rossini Ferreira Lourenço *********-
 
 (OK) Jônatas de Souza Rezende ****************
 
@@ -134,7 +134,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Thalia Santos de Santana ******************
 
-(OPT) Warley Rodrigues de Andrade */
+(OPT) Warley Rodrigues de Andrade ***/-
 
 (OK) Wesley Morais Felix **----------
 
@@ -212,7 +212,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Adallberto Lucena Moura ************
  
-(OK) Andrey Silva Ribeiro ******************************
+(OK) Andrey Silva Ribeiro ********************************
 
 (OK) Anny Karoliny Moraes Ribeiro ***********
 
@@ -226,17 +226,17 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Fernando Maciel da Silva *******-----
 
-Gleyson Israel Alves *-----
+Gleyson Israel Alves ***-----
 
 (OK) Gusttavo Nunes Gomes ***********************************
 
-Heitor de Souza Oliveira
+(DES) Heitor de Souza Oliveira
 
 (OK) Ianka Talita Bastos de Assis **************
 
-(OK) Ígor Justino Rodrigues ***********
+(OK) Ígor Justino Rodrigues *************
 
-Jeferson Rossini Ferreira Lourenço ************
+(OK) Jeferson Rossini Ferreira Lourenço **************
 
 (OK) Jônatas de Souza Rezende ***********
 
@@ -262,7 +262,7 @@ Maciele Xavier Rodrigues *****--
 
 (OK) Thalia Santos de Santana ************************
 
-(OK) Warley Rodrigues de Andrade *****************
+(OK) Warley Rodrigues de Andrade *******************
 
 Wesley Morais Felix ******
 
