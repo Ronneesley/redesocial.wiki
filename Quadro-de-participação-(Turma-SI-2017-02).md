@@ -201,7 +201,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Warley Rodrigues de Andrade ***************************
 
-(OK) Wesley Morais Felix ****----------
+(OK) Wesley Morais Felix ****------------------
 
 (OPT) Willian Wallace de Matteus Silva ********
 
