@@ -48,7 +48,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jônatas de Souza Rezende *****************
 
-(OK) Jonathan Silvestre Sousa **************------
+(OK) Jonathan Silvestre Sousa **************/------
 
 (OK) José Gilvan Jacinto Júnior *****-----------
 
