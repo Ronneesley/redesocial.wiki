@@ -327,7 +327,7 @@ Lara Caroline Damaceno Faria ********
 
 (OK) Warley Rodrigues de Andrade *************************/
 
-(OK) Wesley Morais Felix **-----------
+(OK) Wesley Morais Felix **------------------
 
 (OK) Willian Wallace de Matteus Silva ****************
 
