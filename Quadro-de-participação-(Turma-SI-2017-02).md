@@ -224,7 +224,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Eduardo de Oliveira Silva ********-----
 
-Fernando Maciel da Silva **-----
+(OK) Fernando Maciel da Silva *******-----
 
 Gleyson Israel Alves *-----
 
@@ -240,7 +240,7 @@ Jeferson Rossini Ferreira Lourenço ************
 
 (OK) Jônatas de Souza Rezende ***********
 
-Jonathan Silvestre Sousa *****
+(OK) Jonathan Silvestre Sousa **********
 
 José Gilvan Jacinto Júnior *****--
 
@@ -262,7 +262,7 @@ Maciele Xavier Rodrigues *****--
 
 (OK) Thalia Santos de Santana ************************
 
-(OK) Warley Rodrigues de Andrade ************
+(OK) Warley Rodrigues de Andrade *****************
 
 Wesley Morais Felix ******
 
