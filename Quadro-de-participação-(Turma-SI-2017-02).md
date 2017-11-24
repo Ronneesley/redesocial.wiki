@@ -246,11 +246,11 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Lara Caroline Damaceno Faria ***********
 
-Lucas Pereira de Azevedo *******
+(OPT) Lucas Pereira de Azevedo *******
 
 (OK) Luciano de Carvalho Borba ************
 
-Maciele Xavier Rodrigues *****--
+(OPT) Maciele Xavier Rodrigues *****--
 
 (OK) Macilon Arruda Peixoto *************
 
@@ -264,7 +264,7 @@ Maciele Xavier Rodrigues *****--
 
 (OK) Warley Rodrigues de Andrade **********************
 
-Wesley Morais Felix *********
+(OPT) Wesley Morais Felix *********
 
 (OK) Willian Wallace de Matteus Silva ***********
 
