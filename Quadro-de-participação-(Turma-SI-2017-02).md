@@ -22,7 +22,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
  
 (OK) Andrey Silva Ribeiro ***********************--
 
-(OK) Anny Karoliny Moraes Ribeiro *******/----
+(OK) Anny Karoliny Moraes Ribeiro **********/----
 
 (OK) Brener Gomes de Jesus ********/------
 
@@ -30,11 +30,11 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Davi Ildeu de Faria ********----
 
-(OK) Eduardo de Oliveira Silva *****************
+(OK) Eduardo de Oliveira Silva ********************
 
 (OK) Fernando Maciel da Silva *************//-
 
-(OK) Gleyson Israel Alves *********-
+(OK) Gleyson Israel Alves ************-
 
 (OK) Gusttavo Nunes Gomes ********************
 
@@ -50,9 +50,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jonathan Silvestre Sousa **************/------
 
-(OK) José Gilvan Jacinto Júnior *****-----------
+(OK) José Gilvan Jacinto Júnior ********-----------
 
-(OK) Lara Caroline Damaceno Faria *************
+(OK) Lara Caroline Damaceno Faria ****************
 
 (OK) Lucas Pereira de Azevedo ******************--
 
@@ -151,7 +151,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
  
 (OPT) Andrey Silva Ribeiro ***
 
-(OPT) Anny Karoliny Moraes Ribeiro /
+(OK) Anny Karoliny Moraes Ribeiro **********/
 
 (OPT) Brener Gomes de Jesus **
 
@@ -159,11 +159,11 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Davi Ildeu de Faria **********************
 
-(OPT) Eduardo de Oliveira Silva *
+(OK) Eduardo de Oliveira Silva ***********
 
 (OPT) Fernando Maciel da Silva **---
 
-(OK) Gleyson Israel Alves ***********
+(OK) Gleyson Israel Alves *********************
 
 (OK) Gusttavo Nunes Gomes ***************************
 
@@ -179,9 +179,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jonathan Silvestre Sousa *******---
 
-(OK) José Gilvan Jacinto Júnior ***********
+(OK) José Gilvan Jacinto Júnior *********************
 
-(OPT) Lara Caroline Damaceno Faria ***
+(OK) Lara Caroline Damaceno Faria *************
 
 (OK) Lucas Pereira de Azevedo **********
 
@@ -214,7 +214,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
  
 (OK) Andrey Silva Ribeiro ********************************
 
-(OK) Anny Karoliny Moraes Ribeiro ***********
+(OK) Anny Karoliny Moraes Ribeiro ****************
 
 (OK) Brener Gomes de Jesus ******-----
 
@@ -222,11 +222,11 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Davi Ildeu de Faria **********************
 
-(OK) Eduardo de Oliveira Silva ********-----
+(OK) Eduardo de Oliveira Silva *************-----
 
 (OK) Fernando Maciel da Silva *******-----
 
-Gleyson Israel Alves ***-----
+(OK) Gleyson Israel Alves ********-----
 
 (OK) Gusttavo Nunes Gomes ***********************************
 
@@ -242,9 +242,9 @@ Gleyson Israel Alves ***-----
 
 (OK) Jonathan Silvestre Sousa **********
 
-José Gilvan Jacinto Júnior *****--
+(OK) José Gilvan Jacinto Júnior **********--
 
-Lara Caroline Damaceno Faria ******
+(OK) Lara Caroline Damaceno Faria ***********
 
 Lucas Pereira de Azevedo *******
 
@@ -339,7 +339,7 @@ Adallberto Lucena Moura *******-
  
 (OK) Andrey Silva Ribeiro ******************
 
-Anny Karoliny Moraes Ribeiro ******-
+Anny Karoliny Moraes Ribeiro *******-
 
 Brener Gomes de Jesus ***---
 
@@ -347,11 +347,11 @@ Brener Gomes de Jesus ***---
 
 Davi Ildeu de Faria *******-
 
-Eduardo de Oliveira Silva ******
+Eduardo de Oliveira Silva *******
 
 Fernando Maciel da Silva *
 
-Gleyson Israel Alves *****
+Gleyson Israel Alves ******
 
 (OK) Gusttavo Nunes Gomes ***********************
 
@@ -367,9 +367,9 @@ Jeferson Rossini Ferreira Lourenço ********
 
 (OK) Jonathan Silvestre Sousa ************
 
-José Gilvan Jacinto Júnior ***-
+José Gilvan Jacinto Júnior ****-
 
-Lara Caroline Damaceno Faria *******
+Lara Caroline Damaceno Faria ********
 
 (OK) Lucas Pereira de Azevedo ***************
 
