@@ -275,7 +275,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 Adallberto Lucena Moura *****
  
-Andrey Silva Ribeiro ******
+Andrey Silva Ribeiro *******
 
 (OK) Anny Karoliny Moraes Ribeiro **************
 
