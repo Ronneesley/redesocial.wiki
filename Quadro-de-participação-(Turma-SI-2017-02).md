@@ -147,7 +147,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Banco de dados
 
-(OPT) Adallberto Lucena Moura **
+(OK) Adallberto Lucena Moura ***
  
 (OPT) Andrey Silva Ribeiro ***
 
