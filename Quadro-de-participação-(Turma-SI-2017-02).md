@@ -82,21 +82,21 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Design/construção das páginas
 
-(OPT) Adallberto Lucena Moura *********
+(OK) Adallberto Lucena Moura *******************
  
 (OK) Andrey Silva Ribeiro **********************
 
-(OPT) Anny Karoliny Moraes Ribeiro **-
+(OK) Anny Karoliny Moraes Ribeiro ************-
 
 (OPT) Brener Gomes de Jesus *
 
-(OK) Daniel Moreira Cardoso ****************
+(OK) Daniel Moreira Cardoso **************************
 
 (OK) Davi Ildeu de Faria *******----
 
 (OPT) Eduardo de Oliveira Silva *
 
-(OPT) Fernando Maciel da Silva ********
+(OK) Fernando Maciel da Silva ******************
 
 (OPT) Gleyson Israel Alves ***
 
@@ -110,7 +110,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Jeferson Rossini Ferreira Lourenço *******
 
-(OPT) Jônatas de Souza Rezende ******
+(OK) Jônatas de Souza Rezende ****************
 
 (OPT) Jonathan Silvestre Sousa *********
 
