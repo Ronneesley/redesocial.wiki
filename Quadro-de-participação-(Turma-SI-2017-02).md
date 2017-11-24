@@ -82,7 +82,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Design/construção das páginas
 
-(OK) Adallberto Lucena Moura **********************
+(OK) Adallberto Lucena Moura **********************------
  
 (OK) Andrey Silva Ribeiro ***************************-
 
