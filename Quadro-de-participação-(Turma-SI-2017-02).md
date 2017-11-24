@@ -147,7 +147,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Banco de dados
 
-(OK) Adallberto Lucena Moura ***
+(OK) Adallberto Lucena Moura *************
  
 (OPT) Andrey Silva Ribeiro ***
 
@@ -159,9 +159,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Davi Ildeu de Faria *************************
 
-(OK) Eduardo de Oliveira Silva ***********
+(OK) Eduardo de Oliveira Silva *********************
 
-(OPT) Fernando Maciel da Silva **---
+(OK) Fernando Maciel da Silva **-------------
 
 (OK) Gleyson Israel Alves *********************
 
@@ -201,7 +201,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Warley Rodrigues de Andrade ***************************
 
-(OPT) Wesley Morais Felix ****
+(OK) Wesley Morais Felix ****----------
 
 (OPT) Willian Wallace de Matteus Silva ********
 
