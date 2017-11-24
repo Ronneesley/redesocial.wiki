@@ -335,23 +335,23 @@ Wesley Morais Felix **----
 
 # Participação do grupo
 
-Adallberto Lucena Moura *******-
+(OK) Adallberto Lucena Moura *********-
  
-(OK) Andrey Silva Ribeiro ******************
+(OK) Andrey Silva Ribeiro ********************
 
-Anny Karoliny Moraes Ribeiro *******-
+(OK) Anny Karoliny Moraes Ribeiro *********-
 
 Brener Gomes de Jesus ***---
 
-(OK) Daniel Moreira Cardoso **************
+(OK) Daniel Moreira Cardoso ****************
 
-Davi Ildeu de Faria *******-
+Davi Ildeu de Faria ********-
 
-Eduardo de Oliveira Silva *******
+Eduardo de Oliveira Silva ********
 
-Fernando Maciel da Silva *
+Fernando Maciel da Silva ***
 
-Gleyson Israel Alves ******
+Gleyson Israel Alves *******
 
 (OK) Gusttavo Nunes Gomes ***********************
 
@@ -359,13 +359,13 @@ Heitor de Souza Oliveira *
 
 Ianka Talita Bastos de Assis *********
 
-(OK) Ígor Justino Rodrigues ***************
+(OK) Ígor Justino Rodrigues ****************
 
-Jeferson Rossini Ferreira Lourenço ********
+Jeferson Rossini Ferreira Lourenço *********
 
-(OK) Jônatas de Souza Rezende ******************
+(OK) Jônatas de Souza Rezende *******************
 
-(OK) Jonathan Silvestre Sousa ************
+(OK) Jonathan Silvestre Sousa *************
 
 José Gilvan Jacinto Júnior ****-
 
@@ -387,7 +387,7 @@ Marcos Antonio Arriel Rodrigues ****-
 
 (OK) Thalia Santos de Santana ****************
 
-Warley Rodrigues de Andrade ******
+Warley Rodrigues de Andrade ********
 
 Wesley Morais Felix ****-
 
