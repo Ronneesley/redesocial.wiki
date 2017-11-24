@@ -155,9 +155,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OPT) Brener Gomes de Jesus **
 
-(OK) Daniel Moreira Cardoso ***************************
+(OK) Daniel Moreira Cardoso ****************************
 
-(OK) Davi Ildeu de Faria *************************
+(OK) Davi Ildeu de Faria *************************-----------
 
 (OK) Eduardo de Oliveira Silva *********************
 
