@@ -92,7 +92,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Daniel Moreira Cardoso *****************************
 
-(OK) Davi Ildeu de Faria **********----
+(OK) Davi Ildeu de Faria **********--------------
 
 (OPT) Eduardo de Oliveira Silva ****
 
@@ -108,7 +108,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ígor Justino Rodrigues **********************-
 
-(OK) Jeferson Rossini Ferreira Lourenço *********-
+(OK) Jeferson Rossini Ferreira Lourenço *********-----------
 
 (OK) Jônatas de Souza Rezende ****************
 
