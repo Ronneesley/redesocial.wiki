@@ -273,9 +273,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Documentação
 
-Adallberto Lucena Moura *****
+(OPT) Adallberto Lucena Moura *****
  
-Andrey Silva Ribeiro *******
+(OPT) Andrey Silva Ribeiro *******
 
 (OK) Anny Karoliny Moraes Ribeiro **************
 
@@ -293,13 +293,13 @@ Andrey Silva Ribeiro *******
 
 (OK) Gusttavo Nunes Gomes ***********************************
 
-(OK) Heitor de Souza Oliveira 
+(DES) Heitor de Souza Oliveira 
 
 (OK) Ianka Talita Bastos de Assis *****************/
 
 (OK) Ígor Justino Rodrigues ******************
 
-Jeferson Rossini Ferreira Lourenço ********
+(OPT) Jeferson Rossini Ferreira Lourenço ********
 
 (OK) Jônatas de Souza Rezende *****************
 
@@ -307,7 +307,7 @@ Jeferson Rossini Ferreira Lourenço ********
 
 (OK) José Gilvan Jacinto Júnior *************
 
-Lara Caroline Damaceno Faria *********
+(OPT) Lara Caroline Damaceno Faria *********
 
 (OK) Lucas Pereira de Azevedo **********
 
@@ -345,7 +345,7 @@ Brener Gomes de Jesus ***---
 
 (OK) Daniel Moreira Cardoso ****************
 
-Davi Ildeu de Faria *********-
+(OK) Davi Ildeu de Faria *********-
 
 Eduardo de Oliveira Silva ********
 
