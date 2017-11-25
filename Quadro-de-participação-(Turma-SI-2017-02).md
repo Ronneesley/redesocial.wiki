@@ -88,13 +88,13 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Anny Karoliny Moraes Ribeiro ****************-
 
-(OPT) Brener Gomes de Jesus **
+(OK) Brener Gomes de Jesus **----------
 
 (OK) Daniel Moreira Cardoso *****************************
 
 (OK) Davi Ildeu de Faria **********---------------------
 
-(OPT) Eduardo de Oliveira Silva ****
+(OK) Eduardo de Oliveira Silva ****----------
 
 (OK) Fernando Maciel da Silva ******************
 
@@ -114,7 +114,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jonathan Silvestre Sousa *********----------
 
-(OPT) José Gilvan Jacinto Júnior *****
+(OK) José Gilvan Jacinto Júnior *****----------
 
 (OK) Lara Caroline Damaceno Faria *******************
 
@@ -124,7 +124,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Maciele Xavier Rodrigues ****----------
 
-(OPT) Macilon Arruda Peixoto *******
+(OK) Macilon Arruda Peixoto *******----------
 
 (OK) Marcos Antonio Arriel Rodrigues **----------
 
@@ -341,13 +341,13 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Anny Karoliny Moraes Ribeiro *********--
 
-Brener Gomes de Jesus ***---
+Brener Gomes de Jesus ***----
 
 (OK) Daniel Moreira Cardoso ****************
 
 (OK) Davi Ildeu de Faria *********--
 
-Eduardo de Oliveira Silva ********
+Eduardo de Oliveira Silva ********-
 
 Fernando Maciel da Silva ***
 
@@ -367,7 +367,7 @@ Jeferson Rossini Ferreira Lourenço *********
 
 (OK) Jonathan Silvestre Sousa **************
 
-José Gilvan Jacinto Júnior ****-
+José Gilvan Jacinto Júnior ****--
 
 Lara Caroline Damaceno Faria ********
 
@@ -377,7 +377,7 @@ Luciano de Carvalho Borba ********
 
 Maciele Xavier Rodrigues *******--
 
-Macilon Arruda Peixoto ******
+Macilon Arruda Peixoto ******-
 
 Marcos Antonio Arriel Rodrigues ****-
 
