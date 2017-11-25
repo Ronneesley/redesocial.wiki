@@ -161,7 +161,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Eduardo de Oliveira Silva *********************
 
-(OK) Fernando Maciel da Silva **-------------
+(OK) Fernando Maciel da Silva ************---
 
 (OK) Gleyson Israel Alves *********************
 
