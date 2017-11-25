@@ -149,11 +149,11 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Adallberto Lucena Moura *************
  
-(OPT) Andrey Silva Ribeiro ***
+(OK) Andrey Silva Ribeiro *************
 
 (OK) Anny Karoliny Moraes Ribeiro **********/
 
-(OPT) Brener Gomes de Jesus **
+(OK) Brener Gomes de Jesus **----------
 
 (OK) Daniel Moreira Cardoso ****************************
 
@@ -173,11 +173,11 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ígor Justino Rodrigues **************************
 
-(OPT) Jeferson Rossini Ferreira Lourenço *****
+(OK) Jeferson Rossini Ferreira Lourenço ***************
 
 (OK) Jônatas de Souza Rezende *****************
 
-(OK) Jonathan Silvestre Sousa ********---
+(OK) Jonathan Silvestre Sousa ******************---
 
 (OK) José Gilvan Jacinto Júnior *********************
 
@@ -191,7 +191,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Macilon Arruda Peixoto **********
 
-(OPT) Marcos Antonio Arriel Rodrigues ******
+(OK) Marcos Antonio Arriel Rodrigues ****************
 
 (OK) Paulo Henrique Rodrigues Araujo ****************
 
@@ -201,7 +201,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Warley Rodrigues de Andrade ***************************
 
-(OK) Wesley Morais Felix ****------------------
+(OK) Wesley Morais Felix **************------------------
 
 (OPT) Willian Wallace de Matteus Silva *********
 
@@ -337,11 +337,11 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Adallberto Lucena Moura *********-
  
-(OK) Andrey Silva Ribeiro ********************
+(OK) Andrey Silva Ribeiro *********************
 
 (OK) Anny Karoliny Moraes Ribeiro *********--
 
-Brener Gomes de Jesus ***----
+Brener Gomes de Jesus ***-----
 
 (OK) Daniel Moreira Cardoso ****************
 
@@ -361,11 +361,11 @@ Ianka Talita Bastos de Assis *********
 
 (OK) Ígor Justino Rodrigues *****************
 
-Jeferson Rossini Ferreira Lourenço *********
+(OK) Jeferson Rossini Ferreira Lourenço **********
 
 (OK) Jônatas de Souza Rezende *******************
 
-(OK) Jonathan Silvestre Sousa **************
+(OK) Jonathan Silvestre Sousa ***************
 
 José Gilvan Jacinto Júnior ****--
 
@@ -379,7 +379,7 @@ Maciele Xavier Rodrigues *******--
 
 Macilon Arruda Peixoto ******-
 
-Marcos Antonio Arriel Rodrigues ****-
+Marcos Antonio Arriel Rodrigues *****-
 
 (OK) Paulo Henrique Rodrigues Araujo **************
 
@@ -389,6 +389,6 @@ Marcos Antonio Arriel Rodrigues ****-
 
 Warley Rodrigues de Andrade *********
 
-Wesley Morais Felix *****-
+Wesley Morais Felix ******-
 
 (OK) Willian Wallace de Matteus Silva *********************
