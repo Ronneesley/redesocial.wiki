@@ -130,7 +130,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Paulo Henrique Rodrigues Araujo ***********************
 
-(OPT) Salmi Nunes de Paula Junior *********
+(OPT) Salmi Nunes de Paula Junior **********
 
 (OK) Thalia Santos de Santana ******************
 
@@ -138,7 +138,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Wesley Morais Felix **----------
 
-(OK) Willian Wallace de Matteus Silva **************
+(OK) Willian Wallace de Matteus Silva ***************
 
 
 
@@ -383,7 +383,7 @@ Marcos Antonio Arriel Rodrigues *****-
 
 (OK) Paulo Henrique Rodrigues Araujo **************
 
-(OK) Salmi Nunes de Paula Junior ********************************************
+(OK) Salmi Nunes de Paula Junior *********************************************
 
 (OK) Thalia Santos de Santana ****************
 
@@ -391,4 +391,4 @@ Warley Rodrigues de Andrade *********
 
 Wesley Morais Felix ******-
 
-(OK) Willian Wallace de Matteus Silva *********************
+(OK) Willian Wallace de Matteus Silva **********************
