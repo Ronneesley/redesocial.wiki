@@ -98,7 +98,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Fernando Maciel da Silva ******************
 
-(OPT) Gleyson Israel Alves *****-----------
+(OK) Gleyson Israel Alves *****-----------
 
 (OK) Gusttavo Nunes Gomes *********************
 
@@ -197,7 +197,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Salmi Nunes de Paula Junior ********************
 
-(OPT) Thalia Santos de Santana ******************
+(OK) Thalia Santos de Santana ******************
 
 (OK) Warley Rodrigues de Andrade ***************************
 
@@ -273,9 +273,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Documentação
 
-(OPT) Adallberto Lucena Moura *****
+(OK) Adallberto Lucena Moura **********
  
-(OPT) Andrey Silva Ribeiro *******
+(OK) Andrey Silva Ribeiro ************
 
 (OK) Anny Karoliny Moraes Ribeiro **************
 
@@ -299,7 +299,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ígor Justino Rodrigues ******************
 
-(OPT) Jeferson Rossini Ferreira Lourenço ********
+(OK) Jeferson Rossini Ferreira Lourenço *************
 
 (OK) Jônatas de Souza Rezende *****************
 
@@ -307,7 +307,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) José Gilvan Jacinto Júnior *************
 
-(OPT) Lara Caroline Damaceno Faria *********
+(OK) Lara Caroline Damaceno Faria **************
 
 (OK) Lucas Pereira de Azevedo **********
 
@@ -335,9 +335,9 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 # Participação do grupo
 
-(OK) Adallberto Lucena Moura *********-
+(OK) Adallberto Lucena Moura **********-
  
-(OK) Andrey Silva Ribeiro *********************
+(OK) Andrey Silva Ribeiro **********************
 
 (OK) Anny Karoliny Moraes Ribeiro *********--
 
@@ -361,7 +361,7 @@ Ianka Talita Bastos de Assis *********
 
 (OK) Ígor Justino Rodrigues *****************
 
-(OK) Jeferson Rossini Ferreira Lourenço **********
+(OK) Jeferson Rossini Ferreira Lourenço ***********
 
 (OK) Jônatas de Souza Rezende *******************
 
@@ -369,7 +369,7 @@ Ianka Talita Bastos de Assis *********
 
 José Gilvan Jacinto Júnior ****--
 
-Lara Caroline Damaceno Faria ********
+Lara Caroline Damaceno Faria *********
 
 (OK) Lucas Pereira de Azevedo ***************
 
