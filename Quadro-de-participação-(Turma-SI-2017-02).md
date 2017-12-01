@@ -94,7 +94,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Davi Ildeu de Faria **********---------------------
 
-(OK) Eduardo de Oliveira Silva *****----------
+(OK) Eduardo de Oliveira Silva ******----------
 
 (OK) Fernando Maciel da Silva ******************
 
@@ -118,7 +118,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Lara Caroline Damaceno Faria *******************
 
-(OK) Lucas Pereira de Azevedo **********
+(OK) Lucas Pereira de Azevedo ***********
 
 (OPT) Luciano de Carvalho Borba *********
 
@@ -347,7 +347,7 @@ Brener Gomes de Jesus ***-----
 
 (OK) Davi Ildeu de Faria *********--
 
-(OK) Eduardo de Oliveira Silva *********-
+(OK) Eduardo de Oliveira Silva **********-
 
 Fernando Maciel da Silva ***
 
@@ -371,7 +371,7 @@ José Gilvan Jacinto Júnior ****--
 
 (OK) Lara Caroline Damaceno Faria ***********
 
-(OK) Lucas Pereira de Azevedo *****************
+(OK) Lucas Pereira de Azevedo ******************
 
 Luciano de Carvalho Borba ********
 
