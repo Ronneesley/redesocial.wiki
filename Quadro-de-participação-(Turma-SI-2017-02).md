@@ -24,7 +24,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Anny Karoliny Moraes Ribeiro **********/----
 
-(OK) Brener Gomes de Jesus ********/------
+(OK) Brener Gomes de Jesus ******************/------
 
 (OK) Daniel Moreira Cardoso *****************
 
@@ -50,7 +50,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jonathan Silvestre Sousa **************/------
 
-(OK) José Gilvan Jacinto Júnior **********-----------------
+(OK) José Gilvan Jacinto Júnior ********************-----------------
 
 (OK) Lara Caroline Damaceno Faria **********************
 
@@ -62,7 +62,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Macilon Arruda Peixoto ****************///--
 
-(OK) Marcos Antonio Arriel Rodrigues *****//-----
+(OK) Marcos Antonio Arriel Rodrigues ***************//-----
 
 (OK) Paulo Henrique Rodrigues Araujo ***************
 
@@ -88,7 +88,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Anny Karoliny Moraes Ribeiro ****************-
 
-(OK) Brener Gomes de Jesus **----------
+(OK) Brener Gomes de Jesus ************----------
 
 (OK) Daniel Moreira Cardoso *****************************
 
@@ -114,7 +114,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Jonathan Silvestre Sousa *********----------
 
-(OK) José Gilvan Jacinto Júnior *****----------
+(OK) José Gilvan Jacinto Júnior ***************----------
 
 (OK) Lara Caroline Damaceno Faria *******************
 
@@ -126,7 +126,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Macilon Arruda Peixoto *******----------
 
-(OK) Marcos Antonio Arriel Rodrigues **----------
+(OK) Marcos Antonio Arriel Rodrigues ************----------
 
 (OK) Paulo Henrique Rodrigues Araujo ***********************
 
