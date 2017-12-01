@@ -44,7 +44,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ígor Justino Rodrigues *********************
 
-(OK) Jeferson Rossini Ferreira Lourenço **********************----
+(OK) Jeferson Rossini Ferreira Lourenço ***********************----
 
 (OK) Jônatas de Souza Rezende *****************
 
