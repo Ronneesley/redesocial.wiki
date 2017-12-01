@@ -20,7 +20,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Adallberto Lucena Moura *************-----
  
-(OK) Andrey Silva Ribeiro *****************************--
+(OK) Andrey Silva Ribeiro ******************************--
 
 (OK) Anny Karoliny Moraes Ribeiro **********/----
 
@@ -52,7 +52,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) José Gilvan Jacinto Júnior *********-----------------
 
-(OK) Lara Caroline Damaceno Faria ****************
+(OK) Lara Caroline Damaceno Faria *****************
 
 (OK) Lucas Pereira de Azevedo ******************--
 
@@ -337,7 +337,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Adallberto Lucena Moura **********-
  
-(OK) Andrey Silva Ribeiro ************************
+(OK) Andrey Silva Ribeiro *************************
 
 (OK) Anny Karoliny Moraes Ribeiro *********--
 
@@ -369,7 +369,7 @@ Ianka Talita Bastos de Assis *********
 
 José Gilvan Jacinto Júnior ****--
 
-Lara Caroline Damaceno Faria *********
+(OK) Lara Caroline Damaceno Faria **********
 
 (OK) Lucas Pereira de Azevedo ***************
 
