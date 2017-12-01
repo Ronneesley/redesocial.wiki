@@ -20,7 +20,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Adallberto Lucena Moura *************-----
  
-(OK) Andrey Silva Ribeiro ***********************--
+(OK) Andrey Silva Ribeiro ****************************--
 
 (OK) Anny Karoliny Moraes Ribeiro **********/----
 
@@ -60,7 +60,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Maciele Xavier Rodrigues ************---
 
-(OK) Macilon Arruda Peixoto ***********///--
+(OK) Macilon Arruda Peixoto ****************///--
 
 (OK) Marcos Antonio Arriel Rodrigues *****//-----
 
@@ -337,7 +337,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Adallberto Lucena Moura **********-
  
-(OK) Andrey Silva Ribeiro **********************
+(OK) Andrey Silva Ribeiro ***********************
 
 (OK) Anny Karoliny Moraes Ribeiro *********--
 
@@ -377,7 +377,7 @@ Luciano de Carvalho Borba ********
 
 Maciele Xavier Rodrigues *******--
 
-Macilon Arruda Peixoto ******-
+Macilon Arruda Peixoto *******-
 
 Marcos Antonio Arriel Rodrigues *****-
 
