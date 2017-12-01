@@ -58,7 +58,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Luciano de Carvalho Borba ***********//-----
 
-(OK) Maciele Xavier Rodrigues ************---
+(OK) Maciele Xavier Rodrigues *************---
 
 (OK) Macilon Arruda Peixoto ****************///--
 
