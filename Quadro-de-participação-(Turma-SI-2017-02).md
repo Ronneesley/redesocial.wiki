@@ -44,7 +44,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Ígor Justino Rodrigues *********************
 
-(OK) Jeferson Rossini Ferreira Lourenço *****************----
+(OK) Jeferson Rossini Ferreira Lourenço **********************----
 
 (OK) Jônatas de Souza Rezende *****************
 
@@ -52,7 +52,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) José Gilvan Jacinto Júnior *********-----------------
 
-(OK) Lara Caroline Damaceno Faria *****************
+(OK) Lara Caroline Damaceno Faria **********************
 
 (OK) Lucas Pereira de Azevedo ******************--
 
@@ -361,7 +361,7 @@ Ianka Talita Bastos de Assis *********
 
 (OK) Ígor Justino Rodrigues *****************
 
-(OK) Jeferson Rossini Ferreira Lourenço ************
+(OK) Jeferson Rossini Ferreira Lourenço *************
 
 (OK) Jônatas de Souza Rezende *******************
 
@@ -369,7 +369,7 @@ Ianka Talita Bastos de Assis *********
 
 José Gilvan Jacinto Júnior ****--
 
-(OK) Lara Caroline Damaceno Faria **********
+(OK) Lara Caroline Damaceno Faria ***********
 
 (OK) Lucas Pereira de Azevedo ****************
 
