@@ -371,11 +371,11 @@ José Gilvan Jacinto Júnior ****--
 
 (OK) Lara Caroline Damaceno Faria ***********
 
-(OK) Lucas Pereira de Azevedo ****************
+(OK) Lucas Pereira de Azevedo *****************
 
 Luciano de Carvalho Borba ********
 
-Maciele Xavier Rodrigues *******--
+(OK) Maciele Xavier Rodrigues ********--
 
 Macilon Arruda Peixoto *******-
 
