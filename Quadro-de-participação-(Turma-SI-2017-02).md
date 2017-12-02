@@ -118,7 +118,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Lara Caroline Damaceno Faria *******************
 
-(OK) Lucas Pereira de Azevedo ***********
+(OK) Lucas Pereira de Azevedo ************
 
 (Ok) Luciano de Carvalho Borba **********
 
@@ -371,9 +371,9 @@ José Gilvan Jacinto Júnior ****--
 
 (OK) Lara Caroline Damaceno Faria ***********
 
-(OK) Lucas Pereira de Azevedo ******************
+(OK) Lucas Pereira de Azevedo *******************
 
-Luciano de Carvalho Borba ********
+Luciano de Carvalho Borba *********
 
 (OK) Maciele Xavier Rodrigues ********--
 
