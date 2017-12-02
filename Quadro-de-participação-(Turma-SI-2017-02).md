@@ -120,7 +120,7 @@ Cada atividade pontuada por um membro da equipe, também pontuará para o líder
 
 (OK) Lucas Pereira de Azevedo ***********
 
-(OPT) Luciano de Carvalho Borba *********
+(Ok) Luciano de Carvalho Borba **********
 
 (OK) Maciele Xavier Rodrigues *****----------
 
